@@ -1,0 +1,14 @@
+# Mutation checks: each line injects one deliberate defect, runs the default suite, then restores the file.
+# A useful suite must FAIL for every mutation. Command: python -m pytest -q
+MUTATION: vectorizer refitted on input (fit_transform instead of transform)
+  result: 26 failed, 127 passed, 8 deselected in 44.49s
+MUTATION: lowercasing removed from clean_text
+  result: 4 failed, 149 passed, 8 deselected in 52.28s
+MUTATION: revision pin check removed
+  result: 5 failed, 148 passed, 8 deselected in 50.63s
+MUTATION: HF score range check removed
+  result: 4 failed, 149 passed, 8 deselected in 53.14s
+MUTATION: app: blank-input check removed
+  result: 6 failed, 147 passed, 8 deselected in 51.01s
+MUTATION: app: AutoML label read from wrong mapping key (off-by-one)
+  result: 12 failed, 141 passed, 8 deselected in 50.08s

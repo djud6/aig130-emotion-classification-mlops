@@ -1,0 +1,15 @@
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Local test output (CI uploads its own copy)
+test-results/
+
+# New local MLflow runs. The committed Stage 2 record (mlflow.db, mlartifacts/) is kept.
+mlruns/
+
+# Required model artifacts in john_baseline/ and results/ are intentionally NOT ignored.

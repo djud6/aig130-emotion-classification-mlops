@@ -1,0 +1,5 @@
+# Keep saved artifacts and results byte-identical across Windows/Linux checkouts.
+john_baseline/** -text
+results/** -text
+mlartifacts/** -text
+mlflow.db -text

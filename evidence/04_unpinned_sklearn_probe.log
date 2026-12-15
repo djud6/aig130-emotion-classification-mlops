@@ -1,0 +1,112 @@
+=== Python 3.14, unpinned latest scikit-learn (probe venv at short path C:/Users/David/s3probe/py3.14)
+Traceback (most recent call last):
+  File "C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\scripts\verify_automl_baseline.py", line 16, in <module>
+    model = joblib.load(BASE / 'emotion_automl_model.joblib')
+  File "C:\Users\David\s3probe\py3.14\Lib\site-packages\joblib\numpy_pickle.py", line 755, in load
+    obj = _unpickle(
+        fobj,
+    ...<2 lines>...
+        mmap_mode=validated_mmap_mode,
+    )
+  File "C:\Users\David\s3probe\py3.14\Lib\site-packages\joblib\numpy_pickle.py", line 632, in _unpickle
+    obj = unpickler.load()
+  File "C:\Users\David\anaconda3\Lib\pickle.py", line 1320, in load
+    dispatch[key[0]](self)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\David\anaconda3\Lib\pickle.py", line 1645, in load_stack_global
+    self.append(self.find_class(module, name))
+                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\David\anaconda3\Lib\pickle.py", line 1686, in find_class
+    __import__(module, level=0)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\s3probe\py3.14\Lib\site-packages\flaml\automl\model.py", line 27, in <module>
+    from xgboost import __version__ as xgboost_version
+ModuleNotFoundError: No module named 'xgboost'
+exit=0
+=== Python 3.12, unpinned latest scikit-learn (probe venv at short path C:/Users/David/s3probe/py3.12)
+Traceback (most recent call last):
+  File "C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\scripts\verify_automl_baseline.py", line 16, in <module>
+    model = joblib.load(BASE / 'emotion_automl_model.joblib')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\s3probe\py3.12\Lib\site-packages\joblib\numpy_pickle.py", line 755, in load
+    obj = _unpickle(
+          ^^^^^^^^^^
+  File "C:\Users\David\s3probe\py3.12\Lib\site-packages\joblib\numpy_pickle.py", line 632, in _unpickle
+    obj = unpickler.load()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\David\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pickle.py", line 1256, in load
+    dispatch[key[0]](self)
+  File "C:\Users\David\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pickle.py", line 1581, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pickle.py", line 1622, in find_class
+    __import__(module, level=0)
+  File "C:\Users\David\s3probe\py3.12\Lib\site-packages\flaml\automl\model.py", line 27, in <module>
+    from xgboost import __version__ as xgboost_version
+ModuleNotFoundError: No module named 'xgboost'
+exit=0
+
+##### Re-run after also installing xgboost (shows flaml.automl.model needs xgboost to unpickle John's model)
+=== Python 3.14, unpinned latest scikit-learn + xgboost
+flaml         2.8.0 numpy         2.5.5 scikit-learn  1.10.0 xgboost       3.4.1 
+python 3.14.6 | sklearn 1.10.0 | numpy 2.5.5 | flaml 2.8.0
+model type: flaml.automl.model LRL1Classifier | inner: LogisticRegression
+vectorizer type: TfidfVectorizer | vocabulary size: 10000
+load warnings: ['InconsistentVersionWarning: Trying to unpickle estimator LogisticRegression from version 1.6.1 when using version 1.10.0. This might lead to breakin', 'InconsistentVersionWarning: Trying to unpickle estimator TfidfTransformer from version 1.6.1 when using version 1.10.0. This might lead to breaking ', 'InconsistentVersionWarning: Trying to unpickle estimator TfidfVectorizer from version 1.6.1 when using version 1.10.0. This might lead to breaking c']
+Traceback (most recent call last):
+  File "C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\scripts\verify_automl_baseline.py", line 27, in <module>
+    preds = [mapping[str(int(p))].lower() for p in model.predict(vectorizer.transform([clean(r['text']) for r in rows]))]
+                                                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\s3probe\py3.14\Lib\site-packages\flaml\automl\model.py", line 367, in predict
+    X = self._preprocess(X)
+  File "C:\Users\David\s3probe\py3.14\Lib\site-packages\flaml\automl\model.py", line 1476, in _preprocess
+    if isinstance(X, DataFrame):
+       ~~~~~~~~~~^^^^^^^^^^^^^^
+TypeError: isinstance() arg 2 must be a type, a tuple of types, or a union
+exit=1
+=== Python 3.12, unpinned latest scikit-learn + xgboost
+flaml         2.8.0 numpy         2.5.5 scikit-learn  1.10.0 xgboost       3.4.1 
+python 3.12.14 | sklearn 1.10.0 | numpy 2.5.5 | flaml 2.8.0
+model type: flaml.automl.model LRL1Classifier | inner: LogisticRegression
+vectorizer type: TfidfVectorizer | vocabulary size: 10000
+load warnings: ['InconsistentVersionWarning: Trying to unpickle estimator LogisticRegression from version 1.6.1 when using version 1.10.0. This might lead to breakin', 'InconsistentVersionWarning: Trying to unpickle estimator TfidfTransformer from version 1.6.1 when using version 1.10.0. This might lead to breaking ', 'InconsistentVersionWarning: Trying to unpickle estimator TfidfVectorizer from version 1.6.1 when using version 1.10.0. This might lead to breaking c']
+Traceback (most recent call last):
+  File "C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\scripts\verify_automl_baseline.py", line 27, in <module>
+    preds = [mapping[str(int(p))].lower() for p in model.predict(vectorizer.transform([clean(r['text']) for r in rows]))]
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\s3probe\py3.12\Lib\site-packages\flaml\automl\model.py", line 367, in predict
+    X = self._preprocess(X)
+        ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\s3probe\py3.12\Lib\site-packages\flaml\automl\model.py", line 1476, in _preprocess
+    if isinstance(X, DataFrame):
+       ^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: isinstance() arg 2 must be a type, a tuple of types, or a union
+exit=1
+
+##### Re-run after also installing pandas (FLAML sets DataFrame=None without pandas, so predict() raises TypeError)
+=== Python 3.14, unpinned latest scikit-learn + xgboost + pandas
+python 3.14.6 | sklearn 1.10.0 | numpy 2.5.5 | flaml 2.8.0
+model type: flaml.automl.model LRL1Classifier | inner: LogisticRegression
+vectorizer type: TfidfVectorizer | vocabulary size: 10000
+load warnings: ['InconsistentVersionWarning: Trying to unpickle estimator LogisticRegression from version 1.6.1 when using version 1.10.0. This might lead to breakin', 'InconsistentVersionWarning: Trying to unpickle estimator TfidfTransformer from version 1.6.1 when using version 1.10.0. This might 
+rows: 2000 | rerun predictions matching John's saved predictions: 2000/2000
+rerun accuracy vs actual labels: 0.9050 (John saved: 0.9050)
+mismatches: []
+vocabulary terms containing digits: 0 | test texts with chars outside [a-z ]: 0
+'i am happy with the result.' -> joy | nonzero features: 9
+'I am happy with the result.' -> joy | nonzero features: 9
+'I am   HAPPY   with the result!!!' -> joy | nonzero features: 9
+exit=0
+=== Python 3.12, unpinned latest scikit-learn + xgboost + pandas
+python 3.12.14 | sklearn 1.10.0 | numpy 2.5.5 | flaml 2.8.0
+model type: flaml.automl.model LRL1Classifier | inner: LogisticRegression
+vectorizer type: TfidfVectorizer | vocabulary size: 10000
+load warnings: ['InconsistentVersionWarning: Trying to unpickle estimator LogisticRegression from version 1.6.1 when using version 1.10.0. This might lead to breakin', 'InconsistentVersionWarning: Trying to unpickle estimator TfidfTransformer from version 1.6.1 when using version 1.10.0. This might 
+rows: 2000 | rerun predictions matching John's saved predictions: 2000/2000
+rerun accuracy vs actual labels: 0.9050 (John saved: 0.9050)
+mismatches: []
+vocabulary terms containing digits: 0 | test texts with chars outside [a-z ]: 0
+'i am happy with the result.' -> joy | nonzero features: 9
+'I am happy with the result.' -> joy | nonzero features: 9
+'I am   HAPPY   with the result!!!' -> joy | nonzero features: 9
+exit=0

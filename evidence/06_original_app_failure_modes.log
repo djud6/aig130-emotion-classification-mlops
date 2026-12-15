@@ -1,0 +1,99 @@
++------------------------- Traceback (most recent call last) --------------------------+
+| C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\. |
+| venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py:136 in            |
+| exec_func_with_error_handling                                                        |
+|                                                                                      |
+| C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\. |
+| venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py:953 in        |
+| code_to_exec                                                                         |
+|                                                                                      |
+| C:\Users\David\AppData\Local\Temp\s3_dgq81sxi\app.py:10 in <module>                  |
+|                                                                                      |
+|    7                                                                                 |
+|    8 ROOT=Path(__file__).resolve().parent                                            |
+|    9 BASELINE=ROOT/'john_baseline'                                                   |
+| > 10 CONFIG=json.loads((ROOT/'model_config.json').read_text(encoding='utf-8'))       |
+|   11                                                                                 |
+|   12 st.set_page_config(page_title='Feedback Emotion Demo',page_icon='2026-12-15 15:08:55.978 Uncaught app execution
+Traceback (most recent call last):
+  File "C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 136, in exec_func_with_error_handling
+    result = func()
+             ^^^^^^
+  File "C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 953, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\AppData\Local\Temp\s3_dgq81sxi\app.py", line 10, in <module>
+    CONFIG=json.loads((ROOT/'model_config.json').read_text(encoding='utf-8'))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\David\\AppData\\Local\\Temp\\s3_dgq81sxi\\model_config.json'
+--- missing model_config.json
+  errors=[]
+  success=[]
+  uncaught exception=["[Errno 2] No such file or directory: 'C:\\\\Users\\\\David\\\\AppData\\\\Local\\\\Temp\\\\s3_dgq81sxi\\\\model_config.json'"]
++------------------------- Traceback (most recent call last) --------------------------+
+| C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\. |
+| venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py:136 in            |
+| exec_func_with_error_handling                                                        |
+|                                                                                      |
+| C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\. |
+| venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py:953 in        |
+| code_to_exec                                                                         |
+|                                                                                      |
+| C:\Users\David\AppData\Local\Temp\s3_tktc21z2\app.py:10 in <module>                  |
+|                                                                                      |
+|    7                                                                                 |
+|    8 ROOT=Path(__file__).resolve().parent                                            |
+|    9 BASELINE=ROOT/'john_baseline'                                                   |
+| > 10 CONFIG=json.loads((ROOT/'model_config.json').read_text(encoding='utf-8'))       |
+|   11                                                                                 |
+|   12 st.set_page_config(page_title='Feedback Emotion Demo',page_icon='2026-12-15 15:08:57.292 Uncaught app execution
+Traceback (most recent call last):
+  File "C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 136, in exec_func_with_error_handling
+    result = func()
+             ^^^^^^
+  File "C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 953, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\AppData\Local\Temp\s3_tktc21z2\app.py", line 10, in <module>
+    CONFIG=json.loads((ROOT/'model_config.json').read_text(encoding='utf-8'))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\json\decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\David\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\json\decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+--- model_config.json is invalid JSON
+  errors=[]
+  success=[]
+  uncaught exception=['Expecting property name enclosed in double quotes: line 1 column 2 (char 1)']
+--- model_config.json missing "revision"
+  errors=["The prediction could not be completed: 'revision'"]
+  success=[]
+  uncaught exception=[]
+--- missing vectorizer file
+  errors=['A required model file is missing: C:\\Users\\David\\AppData\\Local\\Temp\\s3_5bk4doe6\\john_baseline\\tfidf_vectorizer.joblib']
+  success=[]
+  uncaught exception=[]
+--- corrupted model file
+  errors=['The prediction could not be completed: 110']
+  success=[]
+  uncaught exception=[]
+--- label mapping missing predicted ID
+  errors=["The prediction could not be completed: '1'"]
+  success=[]
+  uncaught exception=[]
+--- HF weights unavailable (offline, uncached revision)
+  errors=['The prediction could not be completed: Unrecognized model in shivvamm/emotion-distilbert-finetuned. Should have a `model_type` key in its config.json.']
+  success=[]
+  uncaught exception=[]

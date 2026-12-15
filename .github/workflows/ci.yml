@@ -1,0 +1,119 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  # Manual run from the Actions tab; tick the box to also test the real Hugging Face model.
+  workflow_dispatch:
+    inputs:
+      run_hf:
+        description: 'Also run real Hugging Face model tests (downloads ~270 MB)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: '3.12'
+  MLFLOW_DISABLE_AGENT_HINT: '1'
+
+jobs:
+  tests:
+    name: Unit + local-artifact integration tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+            constraints.txt
+
+      - name: Install dependencies (CPU-only PyTorch)
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch -c constraints.txt --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-dev.txt -c constraints.txt
+          mkdir -p test-results
+          python --version | tee test-results/environment.txt
+          pip freeze >> test-results/environment.txt
+
+      - name: Run tests (excludes real Hugging Face downloads)
+        run: python -m pytest -m "not hf" --junitxml=test-results/junit.xml
+
+      - name: Streamlit server smoke test
+        run: python scripts/smoke_test_server.py | tee test-results/server_smoke.txt
+
+      - name: Write test summary
+        if: always()
+        run: |
+          python - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+          import pathlib, xml.etree.ElementTree as ET
+          path = pathlib.Path('test-results/junit.xml')
+          if not path.exists():
+              print('### Tests did not produce a report (see the install step log)')
+          else:
+              s = ET.parse(path).getroot().find('testsuite')
+              print('### pytest: {tests} tests, {failures} failed, {errors} errors, {skipped} skipped'.format(**s.attrib))
+              for case in s.iter('testcase'):
+                  if case.find('failure') is not None or case.find('error') is not None:
+                      print(f"- FAILED `{case.get('classname')}::{case.get('name')}`")
+          EOF
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: test-results/
+
+  hf-integration:
+    name: Real Hugging Face model tests (optional)
+    if: github.event_name == 'workflow_dispatch' && inputs.run_hf
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+            constraints.txt
+
+      - name: Cache Hugging Face weights for the pinned revision
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-${{ hashFiles('model_config.json') }}
+
+      - name: Install dependencies (CPU-only PyTorch)
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch -c constraints.txt --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-dev.txt -c constraints.txt
+          mkdir -p test-results
+
+      - name: Run real Hugging Face tests
+        run: python -m pytest -m hf --junitxml=test-results/junit-hf.xml
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results-hf
+          path: test-results/

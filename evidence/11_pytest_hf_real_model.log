@@ -1,0 +1,20 @@
+$ python -m pytest -m hf -v --junitxml=evidence/junit/pytest_hf.xml
+============================= test session starts =============================
+platform win32 -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\.venv\Scripts\python.exe
+rootdir: C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 161 items / 153 deselected / 8 selected
+
+tests/integration/test_app_real_models.py::test_app_real_hf_prediction PASSED [ 12%]
+tests/integration/test_real_hf.py::test_model_label_set_matches_config PASSED [ 25%]
+tests/integration/test_real_hf.py::test_stage2_manual_example PASSED     [ 37%]
+tests/integration/test_real_hf.py::test_outputs_are_valid[I am so angry about the delay] PASSED [ 50%]
+tests/integration/test_real_hf.py::test_outputs_are_valid[zzzz qqqq] PASSED [ 62%]
+tests/integration/test_real_hf.py::test_outputs_are_valid[text2] PASSED  [ 75%]
+tests/integration/test_real_hf.py::test_outputs_are_valid[\xf1and\xfa caf\xe9] PASSED [ 87%]
+tests/integration/test_real_hf.py::test_reproduces_saved_stage2_predictions PASSED [100%]
+
+- generated xml file: C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\evidence\junit\pytest_hf.xml -
+================ 8 passed, 153 deselected in 62.87s (0:01:02) =================
