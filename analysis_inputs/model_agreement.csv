@@ -1,0 +1,5 @@
+automl_correct,huggingface_correct,rows
+True,True,1195
+True,False,615
+False,True,62
+False,False,128

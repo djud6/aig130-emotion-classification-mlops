@@ -83,6 +83,7 @@ workflow is started manually (Actions → CI → Run workflow → tick *run_hf*)
 - `results/`, `mlflow.db`, `mlartifacts/` — Christian's saved comparison outputs and MLflow run (unchanged).
 - `tests/`, `scripts/`, `.github/workflows/` — Stage 3 tests, helper scripts and CI.
 - `docs/STAGE3_AUDIT.md` — initial audit; `docs/CONTINUOUS_DEPLOYMENT.md` — proposed CD extension.
+- `HANDOFF_Stage3_to_Stage4.md` — handoff to Stage 4/5; `analysis_inputs/` — per-class and confusion tables for both models (`scripts/export_stage4_inputs.py`).
 
 ## Model details
 

@@ -1,0 +1,7 @@
+actual \ predicted,sadness,joy,love,anger,fear,surprise
+sadness,551,12,1,11,6,0
+joy,1,646,34,4,2,8
+love,1,29,127,2,0,0
+anger,15,6,0,248,5,1
+fear,12,2,1,10,192,7
+surprise,2,8,0,0,10,46

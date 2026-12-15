@@ -1,0 +1,11 @@
+actual,predicted,count,share_of_actual_class
+joy,love,34,0.0489
+love,joy,29,0.1824
+anger,sadness,15,0.0545
+fear,sadness,12,0.0536
+sadness,joy,12,0.0207
+sadness,anger,11,0.0189
+fear,anger,10,0.0446
+surprise,fear,10,0.1515
+joy,surprise,8,0.0115
+surprise,joy,8,0.1212
