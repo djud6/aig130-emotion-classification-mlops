@@ -1,0 +1,23 @@
+{
+    "dataset": "dair-ai/emotion",
+    "training_records": 16000,
+    "validation_records": 2000,
+    "testing_records": 2000,
+    "selected_estimator": "lrl1",
+    "best_configuration": {
+        "C": "1.9999999999999998"
+    },
+    "validation_macro_f1": 0.8627623250839312,
+    "test_accuracy": 0.905,
+    "test_macro_precision": 0.8635953899842507,
+    "test_macro_recall": 0.8554223608828564,
+    "test_macro_f1": 0.8593050261557632,
+    "emotion_labels": [
+        "sadness",
+        "joy",
+        "love",
+        "anger",
+        "fear",
+        "surprise"
+    ]
+}
