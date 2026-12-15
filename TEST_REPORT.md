@@ -190,6 +190,7 @@ transformers 5.27.1, FLAML 2.8.0; see `environment.txt` in each run folder).
 | [49646919114](https://github.com/djud6/aig130-emotion-classification-mlops/actions/runs/49646919114) | manual, `run_hf=true` | Tests: 153 passed; **real HF job: 8 passed, 14.34 s** (weights downloaded fresh at the pinned revision) | Success |
 | [49647815371](https://github.com/djud6/aig130-emotion-classification-mlops/actions/runs/49647815371) | push (action-version fix) | Tests: 153 passed, 6.25 s; server smoke passed; no warnings | Success |
 | [49648223223](https://github.com/djud6/aig130-emotion-classification-mlops/actions/runs/49648223223) | manual, `run_hf=true` | Tests: 153 passed, 5.83 s; **real HF job: 8 passed, 10.03 s**, weights loaded from the `actions/cache` copy; no warnings | Success |
+| [49651222631](https://github.com/djud6/aig130-emotion-classification-mlops/actions/runs/49651222631) | push (report §11.11 samples test) | Tests: **159 passed, 8 deselected**; server smoke passed | Success |
 
 The first two runs gave a warning that `actions/upload-artifact@v4` targets the deprecated Node.js 20. The
 workflow was moved to `upload-artifact@v7` and `cache@v6` (Node.js 24), and the later runs passed without the
