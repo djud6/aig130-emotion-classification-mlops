@@ -19,7 +19,7 @@ A test (`test_original_artifacts_unchanged`) checks the SHA-256 of eight origina
   `clean_text`, `validate_text`, `load_config`, `load_automl_artifacts`, `predict_automl`,
   `load_hf_classifier`, `parse_hf_output`, `predict_hf`, and user-readable error types
   (`InvalidInputError`, `ConfigError`, `ArtifactError`, `ModelLoadError`, `UnexpectedOutputError`).
-- `tests/` — 161 pytest tests: 122 mocked unit tests, 31 integration tests on John's real artifacts and
+- `tests/` — 167 pytest tests: 122 mocked unit tests, 37 integration tests on John's real artifacts and
   the saved results, 8 tests on the real Hugging Face model (`-m hf`).
 - `.github/workflows/ci.yml` — CI on push/pull request; optional manual real-model job. Published to
   https://github.com/djud6/aig130-emotion-classification-mlops; runs are listed in `TEST_REPORT.md` §4.4. After

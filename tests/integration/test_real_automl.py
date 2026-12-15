@@ -59,6 +59,20 @@ def test_known_examples(artifacts, config, text, expected):
     assert predictor.predict_automl(text, model, vectorizer, mapping, config['labels'])['label'] == expected
 
 
+@pytest.mark.parametrize('text, expected', [
+    # John's sample predictions in the group report, Section 11.11, including its known error (love -> anger).
+    ('I am so happy and excited about my results.', 'joy'),
+    ('I feel very sad and disappointed today.', 'sadness'),
+    ('I am angry because nobody listened to me.', 'anger'),
+    ('I am afraid about what will happen next.', 'fear'),
+    ('I love spending time with my friends.', 'anger'),
+    ('I was surprised by the unexpected news.', 'surprise'),
+])
+def test_reproduces_report_section_11_11_samples(artifacts, config, text, expected):
+    (model, vectorizer, mapping), _ = artifacts
+    assert predictor.predict_automl(text, model, vectorizer, mapping, config['labels'])['label'] == expected
+
+
 @pytest.mark.parametrize('text', ['zzzz qqqq xxxx', '12345', 'ñandú café', 'a', '!!!', 'word ' * 900])
 def test_unusual_text_still_returns_valid_label(artifacts, config, text):
     (model, vectorizer, mapping), _ = artifacts

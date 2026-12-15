@@ -18,5 +18,5 @@ nothing else was removed. Number 07 is unused.
 | `10_pytest_default.log`, `junit/pytest_default.xml` | Final default run: unit + local-artifact integration tests |
 | `11_pytest_hf_real_model.log`, `junit/pytest_hf.xml` | Real Hugging Face model tests (`pytest -m hf`) |
 | `12_streamlit_server_smoke.log` | Real `streamlit run` server: health check and page load |
-
 | `ci/run-<id>.log`, `ci/run-<id>/` | GitHub Actions logs and downloaded `test-results` artifacts (JUnit XML, environment, server smoke) for the first push run and the first real-HF run; all run links are in `TEST_REPORT.md` §4.4 |
+| `13_pytest_default_final.log`, `junit/pytest_default_final.xml` | Default run after adding the report §11.11 samples test: 159 passed |

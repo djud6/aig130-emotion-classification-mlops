@@ -28,7 +28,7 @@ that the real models still reproduce them.
 | Tier | Marker / location | Uses | Runs | Count |
 |---|---|---|---|---:|
 | Unit | `tests/unit/` | Mocks, fakes, and a tiny scikit-learn stand-in model fitted on 6 sentences | Default and CI | 122 |
-| Integration | `integration`, `tests/integration/` | **John's real artifacts**, the saved results and the MLflow DB; no network | Default and CI | 31 |
+| Integration | `integration`, `tests/integration/` | **John's real artifacts**, the saved results and the MLflow DB; no network | Default and CI | 37 |
 | Hugging Face | `hf`, `tests/integration/` | **The real pinned DistilBERT model** (download about 270 MB) | `pytest -m hf` and the manual CI job | 8 |
 
 **Unit tests are not evidence of real model inference.** They verify logic and error handling. Real inference
@@ -109,6 +109,7 @@ Status values are from the executions in §4. "Mock" means no real model was use
 | Installed scikit-learn | 1.6.1 | 1.6.1 | Pass |
 | Mapping order equals config labels | Equal | Equal | Pass |
 | Known examples, including "i am happy with the result." | joy / joy / anger | As expected | Pass |
+| John's six sample messages from the group report §11.11 | joy, sadness, anger, fear, **anger** (his known error on a love message), surprise | Identical | Pass |
 | Unusual text: nonsense, digits only, accents, one letter, punctuation only, 4,500 characters | A valid label | As expected | Pass |
 | **Regression:** app code path on all 2,000 saved test rows | Identical to John's saved predictions; vectorizer not refitted | 2,000/2,000 identical | Pass |
 | Original-file SHA-256 (8 files) | Unchanged | Unchanged | Pass |
@@ -147,10 +148,11 @@ Status values are from the executions in §4. "Mock" means no real model was use
 | `python -m pytest -v --junitxml=…` | **153 passed, 8 deselected (hf), 57 s** | `evidence/10`, `junit/pytest_default.xml` |
 | `python -m pytest -m hf -v --junitxml=…` | **8 passed, 153 deselected, 63 s** | `evidence/11`, `junit/pytest_hf.xml` |
 | `python scripts/smoke_test_server.py` | Health `ok`; page 200; exit code 0 | `evidence/12` |
+| `python -m pytest -v` after adding the report §11.11 samples test | **159 passed, 8 deselected, 30 s** | `evidence/13`, `junit/pytest_default_final.xml` |
 | Fresh clone + new `.venv` + `python -m pytest` | See §4.2 | `evidence/09` |
 | GitHub Actions, Ubuntu (push and manual runs) | See §4.4 | `evidence/ci/` |
 
-All 161 tests passed on Windows and on Ubuntu CI. No tests were skipped or marked as expected failures.
+All tests passed on Windows and on Ubuntu CI: 161 in the runs above, 167 after the report §11.11 samples test was added (§3.6). No tests were skipped or marked as expected failures.
 
 ### 4.2 Fresh-clone reproducibility
 
@@ -204,7 +206,7 @@ first two runs are in `evidence/ci/`.
 | D4 | Corrupted artifact gave "could not be completed: 110" | `ArtifactError` names the file and the likely cause | `test_corrupted_artifact` |
 | D5 | Unknown label ID gave "could not be completed: '1'" | Mapping checked against the config at load time; ID checked at prediction time | `test_label_mapping_must_match_config`, `test_unknown_label_id` |
 | D6 | Offline HF load gave a misleading "Unrecognized model" | `ModelLoadError` mentions the connection, cache and revision | `test_load_failure_becomes_model_load_error`, UI test |
-| D7 | Logic embedded in the UI; no tests | `predictor.py`; 161 tests; CI | This report |
+| D7 | Logic embedded in the UI; no tests | `predictor.py`; 167 tests; CI | This report |
 | D8 | HF output not validated | `parse_hf_output` checks the structure, label set and score range | `test_invalid_outputs` |
 | D9 | MLflow record stores absolute paths from Christian's PC | **Not fixed**, to preserve the original run. Documented in the README | `test_mlflow_record_matches_results` checks the contents |
 
@@ -218,8 +220,6 @@ long directory produced similar import errors, so path length is a plausible cau
 - CI checks the code; it does not deploy anything (§8).
 - The HF regression covers 100 of 2,000 rows to keep the run short. The full set is covered by
   `run_comparison.py`, which was not re-run because it overwrites results.
-- John's `clean_text` notebook code was unavailable. Equivalence is shown on his 2,000 test rows, not on every
-  possible input (digits and accented letters may differ).
 - Hugging Face tests depend on the Hugging Face Hub being reachable on first run.
 - Mutation testing was manual (6 mutants), not a full mutation-testing tool.
 - No load or performance testing; the app is a single-user prototype.

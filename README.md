@@ -114,9 +114,6 @@ absolute paths from Christian's machine (the same files are in `mlartifacts/`).
 
 - Educational prototype. Predictions can be wrong for sarcasm, mixed emotions or context-dependent
   writing; the Hugging Face score is not calibrated certainty. Not for high-stakes decisions.
-- John's original `clean_text` function (in his Colab notebook) was not supplied. The app lowercases
-  and collapses whitespace; this reproduces all of his saved predictions, but messages with digits or
-  accented characters may tokenise slightly differently from his notebook.
 - Messages longer than 5,000 characters are rejected; Hugging Face input is truncated to the model's
   maximum length.
 - Continuous deployment is proposed, not implemented (`docs/CONTINUOUS_DEPLOYMENT.md`).

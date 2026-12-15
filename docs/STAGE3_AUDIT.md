@@ -56,6 +56,10 @@ reproduces his predictions exactly. Residual risk: text containing digits or acc
 tokenise slightly differently from John's (unseen) function; unknown tokens are ignored by
 `transform()`, so the effect is limited to those tokens.
 
+**Resolved later:** the group report (Section 11.5) shows John's function: `str(text).lower()`, then
+`re.sub(r"\s+", " ", text)`, then `strip()`. That is the same as the app's `clean_text` for text input, so the
+residual risk above does not apply. His six sample predictions (report Section 11.11) are now a regression test.
+
 ## 6. Not changed
 
 John's artifacts, Christian's results, the MLflow record, the model choice, the pinned HF revision and
