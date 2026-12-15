@@ -21,7 +21,9 @@ A test (`test_original_artifacts_unchanged`) checks the SHA-256 of eight origina
   (`InvalidInputError`, `ConfigError`, `ArtifactError`, `ModelLoadError`, `UnexpectedOutputError`).
 - `tests/` — 161 pytest tests: 122 mocked unit tests, 31 integration tests on John's real artifacts and
   the saved results, 8 tests on the real Hugging Face model (`-m hf`).
-- `.github/workflows/ci.yml` — CI on push/pull request; optional manual real-model job.
+- `.github/workflows/ci.yml` — CI on push/pull request; optional manual real-model job. Published to
+  https://github.com/djud6/aig130-emotion-classification-mlops; runs are listed in `TEST_REPORT.md` §4.4. After
+  the first run warned about Node.js 20, `upload-artifact` was updated to v7 and `cache` to v6.
 - `scripts/smoke_test_server.py` — starts the real Streamlit server and checks it responds.
 - `scripts/verify_automl_baseline.py` — reloads John's model and re-predicts his 2,000 saved rows.
 - `constraints.txt`, `requirements-dev.txt`, `pytest.ini`, `.gitignore`, `.gitattributes`.

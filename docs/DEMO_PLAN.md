@@ -11,7 +11,7 @@ have VS Code open on the project. Show real runs, not the saved logs, wherever t
 | 4 | 1:00 | Terminal: `python -m pytest` (~1 min) while showing `tests/` | "Unit tests use mocks to check validation and error handling quickly. Integration tests use John's real artifacts: they re-predict the 2,000 rows and recompute every saved metric independently. Mocked tests are not evidence of model quality." |
 | 5 | 0:30 | `evidence/08_mutation_checks.log` | "To prove the tests are meaningful we deliberately broke the code six ways — for example refitting the vectorizer — and every change made tests fail." |
 | 6 | 0:45 | `streamlit run app.py`: AutoML and Hugging Face predictions on "i am happy with the result.", then blank input | "Real end-to-end check: both models predict joy, Hugging Face at 97.5%, blank input is rejected." |
-| 7 | 0:45 | `.github/workflows/ci.yml`, then the GitHub Actions run page (if the repository is set up) | "Every push runs the tests in a clean Ubuntu environment and publishes JUnit results. The real Hugging Face tests are a separate manual job to keep routine CI fast." |
+| 7 | 0:45 | `.github/workflows/ci.yml`, then the run page at github.com/djud6/aig130-emotion-classification-mlops/actions | "Every push runs the tests in a clean Ubuntu environment and publishes JUnit results. The real Hugging Face tests are a separate manual job to keep routine CI fast." |
 | 8 | 0:30 | `docs/CONTINUOUS_DEPLOYMENT.md` diagram | "Continuous deployment is proposed, not implemented: a gated release to Streamlit Cloud after CI, a post-deploy smoke test and drift monitoring." |
 
 Key distinction to state clearly: **functional validation** (does the software behave correctly?) is

@@ -148,8 +148,9 @@ Status values are from the executions in §4. "Mock" means no real model was use
 | `python -m pytest -m hf -v --junitxml=…` | **8 passed, 153 deselected, 63 s** | `evidence/11`, `junit/pytest_hf.xml` |
 | `python scripts/smoke_test_server.py` | Health `ok`; page 200; exit code 0 | `evidence/12` |
 | Fresh clone + new `.venv` + `python -m pytest` | See §4.2 | `evidence/09` |
+| GitHub Actions, Ubuntu (push and manual runs) | See §4.4 | `evidence/ci/` |
 
-All 161 tests passed. No tests were skipped or marked as expected failures.
+All 161 tests passed on Windows and on Ubuntu CI. No tests were skipped or marked as expected failures.
 
 ### 4.2 Fresh-clone reproducibility
 
@@ -158,7 +159,7 @@ using only the README commands (CPU torch with constraints, then `requirements-d
 `python -m pytest` was run: **153 passed, 8 deselected, 112 s**. The SHA-256 of John's artifacts in the clone
 matched the originals, which confirms that `.gitattributes` prevents line-ending changes. Pip's own download
 cache was shared with the first install. This proves the pinned versions resolve, not that every download
-is still available from a cold cache; the first CI run will show that.
+is still available from a cold cache. The first GitHub Actions run (§4.4) did that on a clean Ubuntu runner.
 
 ### 4.3 Mutation checks: do the tests detect regressions?
 
@@ -174,6 +175,24 @@ is still available from a cold cache; the first CI run will show that.
 Every defect was detected (`evidence/08_mutation_checks.log`). Removing lowercasing is caught only by unit
 tests, not by the 2,000-row regression test, because John's vectorizer lowercases internally. That change
 would not alter real predictions.
+
+### 4.4 GitHub Actions (continuous integration)
+
+Repository: https://github.com/djud6/aig130-emotion-classification-mlops (public). Runner: `ubuntu-latest`,
+Python 3.12.16, with the same package versions as the local environment (scikit-learn 1.6.1, torch 2.15.0+cpu,
+transformers 5.27.1, FLAML 2.8.0; see `environment.txt` in each run folder).
+
+| Run | Trigger | Jobs | Result |
+|---|---|---|---|
+| [49646456172](https://github.com/djud6/aig130-emotion-classification-mlops/actions/runs/49646456172) | push (first push) | Tests: **153 passed, 8 deselected, 6.95 s**; server smoke: health `ok`, page 200; whole run 119 s | Success |
+| [49646919114](https://github.com/djud6/aig130-emotion-classification-mlops/actions/runs/49646919114) | manual, `run_hf=true` | Tests: 153 passed; **real HF job: 8 passed, 14.34 s** (weights downloaded fresh at the pinned revision) | Success |
+| [49647815371](https://github.com/djud6/aig130-emotion-classification-mlops/actions/runs/49647815371) | push (action-version fix) | Tests: 153 passed, 6.25 s; server smoke passed; no warnings | Success |
+| [49648223223](https://github.com/djud6/aig130-emotion-classification-mlops/actions/runs/49648223223) | manual, `run_hf=true` | Tests: 153 passed, 5.83 s; **real HF job: 8 passed, 10.03 s**, weights loaded from the `actions/cache` copy; no warnings | Success |
+
+The first two runs gave a warning that `actions/upload-artifact@v4` targets the deprecated Node.js 20. The
+workflow was moved to `upload-artifact@v7` and `cache@v6` (Node.js 24), and the later runs passed without the
+warning. Logs and the downloaded `test-results` artifacts (JUnit XML, environment, server smoke output) for the
+first two runs are in `evidence/ci/`.
 
 ## 5. Defects and resolutions
 
@@ -195,10 +214,8 @@ long directory produced similar import errors, so path length is a plausible cau
 
 ## 6. Known limitations
 
-- **GitHub Actions has not been run**: no remote repository was created (needs your approval, §8). The workflow
-  YAML was validated by parsing it, and its commands were run locally on Windows. The Ubuntu runner has not been
-  exercised yet, so the first real run is still outstanding evidence.
-- The local tests ran on Windows only. CI will provide the Linux run.
+- Tests ran on Windows (locally) and Ubuntu (CI). macOS was not tested.
+- CI checks the code; it does not deploy anything (§8).
 - The HF regression covers 100 of 2,000 rows to keep the run short. The full set is covered by
   `run_comparison.py`, which was not re-run because it overwrites results.
 - John's `clean_text` notebook code was unavailable. Equivalence is shown on his 2,000 test rows, not on every
@@ -225,13 +242,7 @@ loading, preprocessing or labels is caught before a release, not by a user.
 | Input, config, artifact and output validation | Implemented and tested |
 | Automated tests (unit, integration, real-model) | Implemented and executed |
 | Streamlit AppTest and server smoke tests | Implemented and executed |
-| GitHub Actions CI (`.github/workflows/ci.yml`) | Implemented; **not yet run on GitHub** |
+| GitHub Actions CI (`.github/workflows/ci.yml`) | Implemented and running on every push and pull request (§4.4) |
 | Continuous deployment, monitoring and drift detection | **Proposed only**: `docs/CONTINUOUS_DEPLOYMENT.md` |
 
-**To get a real GitHub Actions run** (needs your action; nothing has been pushed):
-1. Create an empty repository on GitHub (private is fine) without a README.
-2. In this folder: `git remote add origin https://github.com/<account>/<repo>.git`, then `git push -u origin main`.
-3. Open the repository's **Actions** tab. The *CI* workflow starts automatically. Save a screenshot of the run
-   page and download the `test-results` artifact into `evidence/`.
-4. Optional: Actions → CI → *Run workflow* → tick *run_hf* to run the real-model job.
-5. If a step fails, the run summary lists the failing tests. Record the outcome as it is.
+**Running the real-model CI job again:** on GitHub, open Actions → CI → *Run workflow*, tick *run_hf*, then run it.

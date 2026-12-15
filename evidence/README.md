@@ -19,4 +19,4 @@ nothing else was removed. Number 07 is unused.
 | `11_pytest_hf_real_model.log`, `junit/pytest_hf.xml` | Real Hugging Face model tests (`pytest -m hf`) |
 | `12_streamlit_server_smoke.log` | Real `streamlit run` server: health check and page load |
 
-GitHub Actions evidence is not included: no remote repository was used (see `TEST_REPORT.md` §8).
+| `ci/run-<id>.log`, `ci/run-<id>/` | GitHub Actions logs and downloaded `test-results` artifacts (JUnit XML, environment, server smoke) for the first push run and the first real-HF run; all run links are in `TEST_REPORT.md` §4.4 |

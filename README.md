@@ -65,6 +65,8 @@ See `TEST_REPORT.md` for results, `CHANGELOG_STAGE3.md` for changes and `evidenc
 
 ## Continuous integration
 
+[![CI](https://github.com/djud6/aig130-emotion-classification-mlops/actions/workflows/ci.yml/badge.svg)](https://github.com/djud6/aig130-emotion-classification-mlops/actions/workflows/ci.yml)
+
 `.github/workflows/ci.yml` runs on every push and pull request: it builds a clean Python 3.12
 environment on Ubuntu, installs the constrained dependencies, runs `pytest -m "not hf"`, runs the
 Streamlit server smoke test, writes a pass/fail summary on the run page and uploads JUnit XML as
