@@ -1,0 +1,6 @@
+$ python scripts/smoke_test_server.py
+$ C:\Users\David\Downloads\Christian_Stage2_Integration\Christian_Stage2_Integration\.venv\Scripts\python.exe -m streamlit run app.py --server.headless true --server.port 8599 --browser.gatherUsageStats false
+health check: 200 'ok'
+GET /: 200, 7863 bytes, streamlit page: True
+server stopped
+exit code: 0

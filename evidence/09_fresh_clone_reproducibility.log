@@ -1,0 +1,29 @@
+# Fresh-clone reproducibility check: new folder, new .venv, documented commands only.
+$ git clone <local repo> C:/Users/David/s3clean
+$ git log --oneline -1: c8d6484 Stage 3: predictor module, input/config/artifact validation, pytest suite, CI workflow
+$ py -3.12 -m venv .venv   (here: uv-provided CPython 3.12 interpreter)
+$ .venv\Scripts\python -m pip install torch -c constraints.txt --index-url https://download.pytorch.org/whl/cpu
+$ .venv\Scripts\python -m pip install -r requirements-dev.txt -c constraints.txt
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: C:\Users\David\s3clean\.venv\Scripts\python.exe -m pip install --upgrade pip
+$ .venv\Scripts\python -m pytest
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0
+collected 161 items / 8 deselected / 153 selected
+
+tests\integration\test_app_real_models.py .                              [  0%]
+tests\integration\test_real_automl.py .............                      [  9%]
+tests\integration\test_saved_results.py .................                [ 20%]
+tests\unit\test_app_ui.py .................                              [ 31%]
+tests\unit\test_automl_path.py .................................         [ 52%]
+tests\unit\test_config.py ..........................                     [ 69%]
+tests\unit\test_hf_path.py ...........................                   [ 87%]
+tests\unit\test_input_and_preprocessing.py ...................           [100%]
+
+================ 153 passed, 8 deselected in 111.89s (0:01:51) ================
+$ sha256 check of john_baseline in clone:
+93c687e9062979453c0a9d3c7ac004d329614aecb76b192cc941eb39e9b1bd28 *john_baseline/emotion_automl_model.joblib
+5d54867fea8b65dffc5d42166d0bd44d95bf05ce2f0643b99ae6233166c8fdf0 *john_baseline/tfidf_vectorizer.joblib
+10535b4c61a33d870f084457ae555d654be16dd89839fc35940aeffa7f9a23b5 *john_baseline/test_predictions.csv
+# Note: commit c8d6484 was later rewritten as 498271c to remove a message trailer; the file tree is identical (same tree hash f72f255a6be503a0c3d5fe0ea9e33ed8aeec9b44).

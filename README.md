@@ -1,39 +1,120 @@
-# Christian — Stage 2 integration
+# AIG130 Project 3 — Emotion classification with AutoML, Hugging Face and MLOps
 
-This package adds a Hugging Face path beside John’s saved AutoML baseline, compares both models on the same saved 2,000-row test split, records aggregate metrics in MLflow, and provides a Streamlit demo.
+An emotion classifier for short feedback messages (six labels: sadness, joy, love, anger, fear,
+surprise) trained on the Hugging Face `dair-ai/emotion` dataset.
+
+| Stage | Owner | Contribution |
+|---|---|---|
+| 1 | John | Data preprocessing, TF-IDF features, FLAML AutoML (selected L1-regularised logistic regression), evaluation, saved artifacts in `john_baseline/` |
+| 2 | Christian | Pinned Hugging Face DistilBERT classifier, comparison on the same 2,000 test rows, MLflow tracking, Streamlit app |
+| 3 | Jabed | Reproducible environment, input/config/artifact validation, pytest suite, GitHub Actions CI, smoke tests, evidence |
+
+## Reproducible setup (Windows, PowerShell)
+
+Requirements: **Python 3.12** (64-bit) and Git. Keep the project in a short path such as
+`C:\Projects\aig130` — Windows' 260-character path limit can break packages installed deep inside
+`.venv` (or enable long paths in Windows).
+
+```powershell
+py -3.12 -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install torch -c constraints.txt --index-url https://download.pytorch.org/whl/cpu
+pip install -r requirements-dev.txt -c constraints.txt
+```
+
+- `requirements.txt` lists runtime dependencies; `requirements-dev.txt` adds pytest.
+- `constraints.txt` fixes the exact versions verified in Stage 3 (full list in `evidence/02_pip_freeze.txt`).
+- The CPU-only PyTorch index avoids a multi-gigabyte CUDA download. The app does not need a GPU.
+- If `py -3.12` is not found, install Python 3.12 from python.org, or with `uv python install 3.12`.
+- On macOS/Linux use `python3.12 -m venv .venv` and `source .venv/bin/activate`.
+
+**Why Python 3.12 and scikit-learn 1.6.1?** John's model and vectorizer were saved with
+scikit-learn 1.6.1 (recorded inside the `.joblib` files). scikit-learn does not support loading
+models saved by a different version, and 1.6.1 has no Python 3.13+/3.14 build for Windows. With
+these versions John's model reloads without warnings and reproduces all 2,000 of his saved test
+predictions. Loading also needs `xgboost` and `pandas` (FLAML imports them) even though the
+selected estimator is logistic regression.
+
+## Run the app
+
+```powershell
+streamlit run app.py
+```
+
+Choose **John AutoML** or **Hugging Face**, type a message and press **Predict emotion**. The app
+rejects blank input, names the model used and shows the Hugging Face score. The first Hugging Face
+prediction downloads the pinned model weights (about 270 MB) into the Hugging Face cache.
+
+## Run the tests
+
+```powershell
+python -m pytest                 # unit + local-artifact integration tests (~1 minute, offline)
+python -m pytest -m hf           # real Hugging Face model tests (downloads weights on first run)
+python -m pytest tests/unit      # mocked unit tests only (fast)
+python scripts/smoke_test_server.py   # starts the real Streamlit server and checks it responds
+```
+
+| Test group | Location | Models used |
+|---|---|---|
+| Unit | `tests/unit/` | Mocks and a tiny stand-in model — **not** evidence of real model behaviour |
+| Integration | `tests/integration/` marked `integration` | John's real artifacts and saved result files |
+| Hugging Face | `tests/integration/` marked `hf` | The real pinned DistilBERT model |
+
+See `TEST_REPORT.md` for results, `CHANGELOG_STAGE3.md` for changes and `evidence/` for the logs.
+
+## Continuous integration
+
+`.github/workflows/ci.yml` runs on every push and pull request: it builds a clean Python 3.12
+environment on Ubuntu, installs the constrained dependencies, runs `pytest -m "not hf"`, runs the
+Streamlit server smoke test, writes a pass/fail summary on the run page and uploads JUnit XML as
+the `test-results` artifact. The real Hugging Face tests run in a separate job only when the
+workflow is started manually (Actions → CI → Run workflow → tick *run_hf*).
+
+## Code layout
+
+- `app.py` — Streamlit interface (same controls and messages as Stage 2).
+- `predictor.py` — preprocessing, validation, configuration and artifact loading, both prediction paths.
+- `model_config.json` — Hugging Face model ID, pinned 40-character revision, labels.
+- `run_comparison.py` — Christian's evaluation and MLflow logging script (unchanged).
+- `john_baseline/` — John's original artifacts (unchanged; checksums verified by tests).
+- `results/`, `mlflow.db`, `mlartifacts/` — Christian's saved comparison outputs and MLflow run (unchanged).
+- `tests/`, `scripts/`, `.github/workflows/` — Stage 3 tests, helper scripts and CI.
+- `docs/STAGE3_AUDIT.md` — initial audit; `docs/CONTINUOUS_DEPLOYMENT.md` — proposed CD extension.
 
 ## Model details
-- Model ID: `shivvamm/emotion-distilbert-finetuned`
-- Pinned revision: `f2b363b0bcfa07a37d153d2483475c6850b653b6`
-- License listed on model card: MIT
-- Labels: sadness, joy, love, anger, fear, surprise
-- Hugging Face model page: https://huggingface.co/shivvamm/emotion-distilbert-finetuned
 
-## Compare models
-1. Install the packages in `requirements.txt` in a Python environment. A CPU-only PyTorch install is sufficient; the Hugging Face weights download the first time.
-2. Run `python run_comparison.py` from this folder.
-3. Open `results/metrics_comparison.csv`, `results/comparison_metrics.json`, the classification report, confusion matrix, and `results/mlflow_run.json`.
-4. To view MLflow, run `mlflow ui --backend-store-uri sqlite:///./mlflow.db` and open the local URL printed in the terminal.
+- Hugging Face model: `shivvamm/emotion-distilbert-finetuned`, revision
+  `f2b363b0bcfa07a37d153d2483475c6850b653b6`, MIT licence listed on the model card
+  (https://huggingface.co/shivvamm/emotion-distilbert-finetuned).
+- AutoML model: FLAML `LRL1Classifier` (scikit-learn `LogisticRegression`, L1, C ≈ 2) on 10,000 TF-IDF features.
 
-The script evaluates the Hugging Face model against John’s saved predictions on the same 2,000 test messages and actual labels. It recomputes John’s metrics from his prediction CSV and compares them with his metrics JSON; the recomputed values match. This Windows host blocked a scikit-learn native extension while loading John’s serialized model, so this run did not freshly reload or rerun his classifier. On a standard Python environment, the app’s AutoML path requires the included scikit-learn, FLAML, and XGBoost dependencies. Hugging Face uses its tokenizer on raw text with truncation. The script saves row-level predictions locally, but logs only aggregate metrics and summary artifacts to MLflow; it does not log feedback text.
+## Observed comparison (Stage 2, same 2,000 test rows)
 
-## Observed comparison
+| Model | Accuracy | Macro-F1 |
+|---|---:|---:|
+| John AutoML | 90.50% | 85.93% |
+| Hugging Face (pinned revision) | 62.85% | 48.57% |
 
-Both models were compared on John’s same 2,000 saved test rows. John AutoML: accuracy 90.50%, macro-F1 85.93%. Hugging Face: accuracy 62.85%, macro-F1 48.57%. On this split, the Hugging Face model scored lower. See `RESULTS.md` and the per-class result files.
+Details: `RESULTS.md` and `results/`. Stage 3 re-verified these numbers from the saved predictions
+with an independent implementation (scikit-learn metrics) and confirmed they match the JSON, CSV
+and MLflow records. Stage 3 did not re-run the full evaluation.
 
-The AutoML test predictions were taken from John’s saved CSV because this Windows runtime blocked a native scikit-learn component during model loading. The saved-prediction metrics were recomputed and match John’s metrics file. The Streamlit app was manually verified on Windows using the example “i am happy with the result.” Both model choices predicted joy; the Hugging Face app displayed a 97.5% score. Screenshots of both successful predictions are included in the group report. The sandbox itself could not connect to the app through its local HTTP health check; that environment limitation is separate from the successful manual verification.
+## Compare models again (optional, slow)
 
-## Run the Streamlit demo
-Run `streamlit run app.py` from this folder. The app supports both models, rejects blank input, names the model used, and reports the Hugging Face score. The first Hugging Face prediction downloads model weights if they are not cached.
-
-## Package contents
-- `app.py`: Streamlit UI.
-- `run_comparison.py`: reproducible evaluation and MLflow logging.
-- `model_config.json`: model ID, pinned revision, license note, labels.
-- `john_baseline/`: John’s original model artifacts and README, copied from the supplied handoff ZIP.
-- `RESULTS.md`: summary of what ran and the measured results.
-- `results/`: actual comparison outputs from the 2,000-row evaluation.
-- `mlflow.db` and `mlartifacts/`: local MLflow run record and non-text summary artifacts.
+`python run_comparison.py` re-runs Hugging Face inference on all 2,000 rows, **overwrites** the
+files in `results/` and adds a new MLflow run. It is not needed to use or test the app. To browse
+the existing MLflow run: `mlflow ui --backend-store-uri sqlite:///./mlflow.db`. Metrics and
+parameters display normally; artifact links do not open on other computers because MLflow stored
+absolute paths from Christian's machine (the same files are in `mlartifacts/`).
 
 ## Known limitations
-This is an educational prototype. The model can misclassify sarcasm, mixed emotions, or context-dependent writing; its score is not calibrated certainty. The baseline’s existing test results are preserved. Review the model card and license before reuse beyond this coursework.
+
+- Educational prototype. Predictions can be wrong for sarcasm, mixed emotions or context-dependent
+  writing; the Hugging Face score is not calibrated certainty. Not for high-stakes decisions.
+- John's original `clean_text` function (in his Colab notebook) was not supplied. The app lowercases
+  and collapses whitespace; this reproduces all of his saved predictions, but messages with digits or
+  accented characters may tokenise slightly differently from his notebook.
+- Messages longer than 5,000 characters are rejected; Hugging Face input is truncated to the model's
+  maximum length.
+- Continuous deployment is proposed, not implemented (`docs/CONTINUOUS_DEPLOYMENT.md`).
