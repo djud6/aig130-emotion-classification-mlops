@@ -1,0 +1,733 @@
+Unit + local-artifact integration tests	Set up job	﻿2026-12-15T21:01:44.4216648Z Current runner version: '2.338.2'
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4236627Z ##[group]Runner Image Provisioner
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4237365Z Hosted Compute Agent
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4237831Z Version: 20261111.635
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4238423Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4239027Z Build Date: 2026-11-11T01:49:01Z
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4239610Z Worker ID: {906bbb7d-bca0-4ba4-be78-89835dc95601}
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4240326Z Region: westcentralus
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4241010Z Cloud: Azure
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4241829Z ##[endgroup]
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4243038Z ##[group]Operating System
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4243597Z Ubuntu
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4244072Z 26.04.1
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4244503Z LTS
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4244963Z ##[endgroup]
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4245458Z ##[group]Runner Image
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4245936Z Image: ubuntu-26.04
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4246493Z Version: 20261129.15.1
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4247344Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4248747Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4249504Z ##[endgroup]
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4250494Z ##[group]GITHUB_TOKEN Permissions
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4252234Z Contents: read
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4252838Z Metadata: read
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4253339Z ##[endgroup]
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4255463Z Secret source: Actions
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4256234Z Cache mode: write
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4256819Z Prepare workflow directory
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4612728Z Prepare all required actions
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.4667581Z Getting action download info
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.8973675Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:44.9727687Z Download action repository 'actions/setup-python@v6' (SHA:ece7cb06caefa5fff74198d8649806c4678c61a1)
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:45.2200179Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+Unit + local-artifact integration tests	Set up job	2026-12-15T21:01:45.5430171Z Complete job name: Unit + local-artifact integration tests
+Unit + local-artifact integration tests	Run actions/checkout@v5	﻿2026-12-15T21:01:45.6241545Z ##[group]Run actions/checkout@v5
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6242681Z with:
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6243517Z   repository: djud6/aig130-emotion-classification-mlops
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6250686Z   token: ***
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6251523Z   ssh-strict: true
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6252255Z   ssh-user: git
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6252996Z   persist-credentials: true
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6253803Z   clean: true
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6254534Z   sparse-checkout-cone-mode: true
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6255404Z   fetch-depth: 1
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6256108Z   fetch-tags: false
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6256848Z   show-progress: true
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6257583Z   lfs: false
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6258430Z   submodules: false
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6259249Z   set-safe-directory: true
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6260091Z   allow-unsafe-pr-checkout: false
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6261352Z env:
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6262025Z   PYTHON_VERSION: 3.12
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6262839Z   MLFLOW_DISABLE_AGENT_HINT: 1
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.6263655Z ##[endgroup]
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8258562Z Syncing repository: djud6/aig130-emotion-classification-mlops
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8262206Z ##[group]Getting Git version info
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8264358Z Working directory is '/home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops'
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8267524Z [command]/usr/bin/git version
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8268638Z git version 2.56.1
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8283301Z ##[endgroup]
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8294360Z Temporarily overriding HOME='/home/runner/work/_temp/e4f3dca4-6777-4bd3-a0c6-6b1043641dbf' before making global git config changes
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8297868Z Adding repository directory to the temporary git global config as a safe directory
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8301980Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8357474Z Deleting the contents of '/home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops'
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8363712Z ##[group]Initializing the repository
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8366292Z [command]/usr/bin/git init /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8438193Z hint: Using 'master' as the name for the initial branch. This default branch name
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8440882Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8443293Z hint: to use in all of your new repositories, which will suppress this warning,
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8445277Z hint: call:
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8446375Z hint:
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8447733Z hint: 	git config --global init.defaultBranch <name>
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8449307Z hint:
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8450914Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8453258Z hint: 'development'. The just-created branch can be renamed via this command:
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8455278Z hint:
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8456392Z hint: 	git branch -m <name>
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8457331Z hint:
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8458480Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8462551Z Initialized empty Git repository in /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/.git/
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8468551Z [command]/usr/bin/git remote add origin https://github.com/djud6/aig130-emotion-classification-mlops
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8831918Z ##[endgroup]
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8833634Z ##[group]Disabling automatic garbage collection
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8838977Z [command]/usr/bin/git config --local gc.auto 0
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8870509Z ##[endgroup]
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8872555Z ##[group]Setting up auth
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8876146Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.8911073Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.9285512Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.9318881Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.9549784Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.9579106Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.9809143Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.9843359Z ##[endgroup]
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.9844695Z ##[group]Fetching the repository
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:45.9851368Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +6bddec62d59104895fd16b1df21e156de30d0145:refs/remotes/origin/main
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7299035Z From https://github.com/djud6/aig130-emotion-classification-mlops
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7301476Z  * [new ref]         6bddec62d59104895fd16b1df21e156de30d0145 -> origin/main
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7305371Z ##[endgroup]
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7307096Z ##[group]Determining the checkout info
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7309102Z ##[endgroup]
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7313426Z [command]/usr/bin/git sparse-checkout disable
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7368655Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7397181Z ##[group]Checking out the ref
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7399198Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7535226Z Switched to a new branch 'main'
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7539846Z branch 'main' set up to track 'origin/main'.
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7545162Z ##[endgroup]
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7580927Z [command]/usr/bin/git log -1 --format=%H
+Unit + local-artifact integration tests	Run actions/checkout@v5	2026-12-15T21:01:46.7602154Z 6bddec62d59104895fd16b1df21e156de30d0145
+Unit + local-artifact integration tests	Run actions/setup-python@v6	﻿2026-12-15T21:01:46.8412391Z ##[group]Run actions/setup-python@v6
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8413345Z with:
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8414003Z   python-version: 3.12
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8414736Z   cache: pip
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8415820Z   cache-dependency-path: requirements.txt
+Unit + local-artifact integration tests	Run actions/setup-python@v6	requirements-dev.txt
+Unit + local-artifact integration tests	Run actions/setup-python@v6	constraints.txt
+Unit + local-artifact integration tests	Run actions/setup-python@v6	
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8417123Z   check-latest: false
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8424226Z   token: ***
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8424931Z   update-environment: true
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8425733Z   allow-prereleases: false
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8426503Z   freethreaded: false
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8427198Z env:
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8427846Z   PYTHON_VERSION: 3.12
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8428614Z   MLFLOW_DISABLE_AGENT_HINT: 1
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.8429411Z ##[endgroup]
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.9816532Z ##[group]Installed versions
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.9900603Z Successfully set up CPython (3.12.16)
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:46.9902192Z ##[endgroup]
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:47.0737202Z [command]/opt/hostedtoolcache/Python/3.12.16/x64/bin/pip cache dir
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:49.2110025Z /home/runner/.cache/pip
+Unit + local-artifact integration tests	Run actions/setup-python@v6	2026-12-15T21:01:49.4060712Z pip cache is not found
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	﻿2026-12-15T21:01:49.4187878Z ##[group]Run python -m pip install --upgrade pip
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4188273Z ^[[36;1mpython -m pip install --upgrade pip^[[0m
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4188741Z ^[[36;1mpip install torch -c constraints.txt --index-url https://download.pytorch.org/whl/cpu^[[0m
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4189219Z ^[[36;1mpip install -r requirements-dev.txt -c constraints.txt^[[0m
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4189521Z ^[[36;1mmkdir -p test-results^[[0m
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4189806Z ^[[36;1mpython --version | tee test-results/environment.txt^[[0m
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4190120Z ^[[36;1mpip freeze >> test-results/environment.txt^[[0m
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4227740Z shell: /usr/bin/bash -e {0}
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4227982Z env:
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4228194Z   PYTHON_VERSION: 3.12
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4228397Z   MLFLOW_DISABLE_AGENT_HINT: 1
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4228661Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4229022Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4229424Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4229776Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4230082Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4230388Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:49.4230650Z ##[endgroup]
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:50.7426890Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (26.3)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:50.8445543Z Collecting pip
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:50.9110033Z   Downloading pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:50.9330424Z Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:51.0444920Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 30.2 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:51.2954711Z Installing collected packages: pip
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:51.2955516Z   Attempting uninstall: pip
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:51.2974497Z     Found existing installation: pip 26.3
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:51.3433061Z     Uninstalling pip-26.3:
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:51.3484449Z       Successfully uninstalled pip-26.3
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:52.2834669Z Successfully installed pip-26.3.1
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:53.3679060Z Looking in indexes: https://download.pytorch.org/whl/cpu
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:53.5715339Z Collecting torch
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:53.6672538Z   Downloading torch-2.15.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (35 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:53.7128390Z Collecting filelock (from torch)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:53.7805508Z   Downloading filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:53.8117721Z Collecting typing-extensions>=4.13.0 (from torch)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:53.8307887Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:53.8551423Z Collecting setuptools>=77.0.3 (from torch)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:53.8744318Z   Downloading setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:53.9403765Z Collecting sympy>=1.13.3 (from torch)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:53.9598997Z   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:54.0091283Z Collecting networkx>=2.5.1 (from torch)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:54.0282616Z   Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:54.0558092Z Collecting jinja2 (from torch)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:54.0751854Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:54.1204225Z Collecting fsspec>=0.8.5 (from torch)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:54.1396939Z   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:54.1784813Z Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:54.1974072Z   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:54.2305745Z Collecting MarkupSafe>=2.0 (from jinja2->torch)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:54.2507466Z   Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:54.2805149Z Downloading torch-2.15.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl (209.5 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:56.3619303Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 209.5/209.5 MB 102.7 MB/s  0:00:02
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:56.3815539Z Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:56.4454435Z Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:56.5638320Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 18.7 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:56.5833265Z Downloading setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:56.7877162Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 5.1 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:56.8072479Z Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:56.8702938Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 99.0 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:56.8897212Z Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:56.8951627Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 73.4 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:56.9140210Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:57.0241804Z Downloading filelock-4.2.4-py3-none-any.whl (162 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:57.0461170Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:57.0674324Z Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:01:57.3782445Z Installing collected packages: mpmath, typing-extensions, sympy, setuptools, networkx, MarkupSafe, fsspec, filelock, jinja2, torch
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:14.7647278Z 
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:14.7661213Z Successfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 setuptools-78.1.0 sympy-1.14.0 torch-2.15.0+cpu typing-extensions-4.16.0
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:15.6137080Z Requirement already satisfied: torch>=2.0 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from -r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 3)) (2.15.0+cpu)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:15.7270891Z Collecting transformers<6,>=4.38 (from -r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:15.7943244Z   Downloading transformers-5.27.1-py3-none-any.whl.metadata (27 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:15.9242638Z Collecting scikit-learn==1.6.1 (from -r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 7))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:15.9432255Z   Downloading scikit_learn-1.6.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (18 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:15.9789811Z Collecting flaml>=2.0 (from -r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 9))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:15.9973618Z   Downloading flaml-2.8.0-py3-none-any.whl.metadata (14 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.0462402Z Collecting xgboost>=2.0 (from -r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 10))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.0650376Z   Downloading xgboost-3.4.1-py3-none-manylinux_2_28_x86_64.whl.metadata (2.0 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.2529259Z Collecting pandas>=2.0 (from -r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 11))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.2716537Z   Downloading pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.3063357Z Collecting joblib>=1.3 (from -r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 12))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.3257817Z   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.4687990Z Collecting matplotlib>=3.7 (from -r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 13))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.4875438Z   Downloading matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.6969300Z Collecting mlflow>=2.10 (from -r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.7163368Z   Downloading mlflow-3.18.1-py3-none-any.whl.metadata (50 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.7599598Z Collecting streamlit>=1.32 (from -r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 15))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.7783990Z   Downloading streamlit-1.68.0-py3-none-any.whl.metadata (14 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.8155270Z Collecting pytest>=8.0 (from -r requirements-dev.txt (line 2))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:16.8350302Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.0120378Z Collecting numpy>=1.19.5 (from scikit-learn==1.6.1->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 7))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.0304863Z   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.1281180Z Collecting scipy>=1.6.0 (from scikit-learn==1.6.1->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 7))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.1468922Z   Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.1855136Z Collecting threadpoolctl>=3.1.0 (from scikit-learn==1.6.1->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 7))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.2045752Z   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.2503214Z Collecting huggingface-hub<3.0,>=2.4.0 (from transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.2689492Z   Downloading huggingface_hub-2.7.0-py3-none-any.whl.metadata (16 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.3033359Z Collecting packaging>=20.0 (from transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.3219062Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.3786853Z Collecting pyyaml>=5.1 (from transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.3978515Z   Downloading pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.7601863Z Collecting regex>=2025.10.22 (from transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.7788801Z   Downloading regex-2026.12.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (42 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.8923020Z Collecting tokenizers<0.24.0,>=0.23.1 (from transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.9108943Z   Downloading tokenizers-0.23.3-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.8 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.9431220Z Collecting typer (from transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:17.9615895Z   Downloading typer-0.29.3-py3-none-any.whl.metadata (16 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.0596641Z Collecting safetensors>=0.8.0 (from transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.0782328Z   Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.1143585Z Collecting tqdm>=4.60 (from transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.1329808Z   Downloading tqdm-4.70.2-py3-none-any.whl.metadata (57 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.1747460Z Collecting kernels<0.20,>=0.19.1 (from transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.1938823Z   Downloading kernels-0.19.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.2 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.2439762Z Collecting click<9.0.0,>=8.4.2 (from huggingface-hub<3.0,>=2.4.0->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.2624126Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.2654617Z Requirement already satisfied: filelock>=3.10.0 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from huggingface-hub<3.0,>=2.4.0->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4)) (4.2.4)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.2657935Z Requirement already satisfied: fsspec>=2023.5.0 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from huggingface-hub<3.0,>=2.4.0->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4)) (2026.9.0)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.3102528Z Collecting hf-xet<2.0.0,>=1.8.0 (from huggingface-hub<3.0,>=2.4.0->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.3287837Z   Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.3560884Z Collecting httpx2<3,>=2.0.0 (from huggingface-hub<3.0,>=2.4.0->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.3744605Z   Downloading httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.3812545Z Requirement already satisfied: typing-extensions>=4.1.0 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from huggingface-hub<3.0,>=2.4.0->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4)) (4.16.0)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.4204916Z Collecting anyio>=4.10 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.4399299Z   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.4658950Z Collecting httpcore2==2.18.1 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.4844586Z   Downloading httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.5139141Z Collecting idna>=3.18 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.5322387Z   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.5638925Z Collecting truststore>=0.10 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.5825100Z   Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.6107786Z Collecting h11>=0.16 (from httpcore2==2.18.1->httpx2<3,>=2.0.0->huggingface-hub<3.0,>=2.4.0->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.6301904Z   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.6600305Z Collecting tomlkit>=0.13.3 (from kernels<0.20,>=0.19.1->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.6784637Z   Downloading tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.6839398Z Requirement already satisfied: setuptools>=77.0.3 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from torch>=2.0->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 3)) (78.1.0)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.6842951Z Requirement already satisfied: sympy>=1.13.3 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from torch>=2.0->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 3)) (1.14.0)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.6846194Z Requirement already satisfied: networkx>=2.5.1 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from torch>=2.0->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 3)) (3.7)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.6849068Z Requirement already satisfied: jinja2 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from torch>=2.0->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 3)) (3.1.6)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.7100897Z Collecting nvidia-nccl-cu13 (from xgboost>=2.0->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 10))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.7286144Z   Downloading nvidia_nccl_cu13-2.32.7-py3-none-manylinux_2_27_x86_64.whl.metadata (2.1 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.7698790Z Collecting python-dateutil>=2.9.0 (from pandas>=2.0->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 11))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.7884781Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.8325944Z Collecting cloudpickle>=3.0 (from joblib>=1.3->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 12))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.8512307Z   Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.9109023Z Collecting contourpy>=1.0.1 (from matplotlib>=3.7->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 13))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.9297125Z   Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.9701187Z Collecting cycler>=0.10 (from matplotlib>=3.7->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 13))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:18.9887001Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:19.1115704Z Collecting fonttools>=4.28.2 (from matplotlib>=3.7->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 13))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:19.1302880Z   Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:19.2933927Z Collecting kiwisolver>=1.3.1 (from matplotlib>=3.7->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 13))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:19.3124370Z   Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:19.6214046Z Collecting pillow>=9 (from matplotlib>=3.7->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 13))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:19.6401464Z   Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:19.9368715Z Collecting pyparsing>=3 (from matplotlib>=3.7->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 13))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:19.9557633Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:20.0034358Z Collecting mlflow-skinny==3.18.1 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:20.0229136Z   Downloading mlflow_skinny-3.18.1-py3-none-any.whl.metadata (51 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:20.7113774Z Collecting mlflow-tracing==3.18.1 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:20.7302866Z   Downloading mlflow_tracing-3.18.1-py3-none-any.whl.metadata (19 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:20.7603147Z Collecting Flask-CORS<7 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:20.7787737Z   Downloading flask_cors-6.0.5-py3-none-any.whl.metadata (5.4 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:20.9210304Z Collecting Flask<4 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:20.9402391Z   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.3494540Z Collecting aiohttp<4,>=3.7.0 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.3689155Z   Downloading aiohttp-3.14.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.4044296Z Collecting alembic!=1.10.0,<2 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.4230994Z   Downloading alembic-1.20.1-py3-none-any.whl.metadata (7.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.5837410Z Collecting cryptography<51,>=43.0.0 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.6061293Z   Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.4 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.6437089Z Collecting docker<8,>=4.0.0 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.6622093Z   Downloading docker-7.2.0-py3-none-any.whl.metadata (3.8 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.6917225Z Collecting graphene<4 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.7105067Z   Downloading graphene-3.4.3-py2.py3-none-any.whl.metadata (6.9 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.7663556Z Collecting gunicorn<27 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.7848443Z   Downloading gunicorn-26.2.0-py3-none-any.whl.metadata (5.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.8369486Z Collecting huey<4,>=2.5.4 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.8554780Z   Downloading huey-3.5.5-py3-none-any.whl.metadata (5.7 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.9326463Z Collecting pyarrow<27,>=4.0.0 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.9511682Z   Downloading pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:21.9837233Z Collecting skops<1 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.0024050Z   Downloading skops-0.16.0-py3-none-any.whl.metadata (4.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.2982388Z Collecting sqlalchemy<3,>=1.4.0 (from mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.3170364Z   Downloading sqlalchemy-2.1.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.3827736Z Collecting cachetools<8,>=5.0.0 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.4019269Z   Downloading cachetools-7.3.6-py3-none-any.whl.metadata (5.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.4639065Z Collecting databricks-sdk<1,>=0.20.0 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.4825377Z   Downloading databricks_sdk-0.176.0-py3-none-any.whl.metadata (44 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.5412167Z Collecting fastapi<1 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.5597686Z   Downloading fastapi-0.168.1-py3-none-any.whl.metadata (27 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.5980660Z Collecting gitpython<4,>=3.1.9 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.6166727Z   Downloading gitpython-3.2.1-py3-none-any.whl.metadata (13 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.6677428Z Collecting importlib_metadata!=4.7.0,<11,>=3.7.0 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.6904376Z   Downloading importlib_metadata-10.2.0-py3-none-any.whl.metadata (4.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.7214305Z Collecting opentelemetry-api<3,>=1.9.0 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.7400143Z   Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.7699310Z Collecting opentelemetry-proto<3,>=1.9.0 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.7889620Z   Downloading opentelemetry_proto-1.46.1-py3-none-any.whl.metadata (2.4 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.8261888Z Collecting opentelemetry-sdk<3,>=1.9.0 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.8450005Z   Downloading opentelemetry_sdk-1.46.1-py3-none-any.whl.metadata (1.7 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.9631778Z Collecting protobuf<8,>=3.12.0 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:22.9818860Z   Downloading protobuf-7.37.0-cp310-abi3-manylinux2014_x86_64.whl.metadata (587 bytes)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.0686633Z Collecting pydantic<3,>=2.0.0 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.0879477Z   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.1810161Z Collecting python-dotenv<2,>=0.19.0 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.1998769Z   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.2272399Z Collecting python-multipart<1,>=0.0.18 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.2461369Z   Downloading python_multipart-0.0.34-py3-none-any.whl.metadata (6.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.2781350Z Collecting requests<3,>=2.17.3 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.2965824Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.3305479Z Collecting sqlparse<1,>=0.4.0 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.3491614Z   Downloading sqlparse-0.6.1-py3-none-any.whl.metadata (6.9 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.4911858Z Collecting starlette<2 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.5118296Z   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.5533875Z Collecting uvicorn<1 (from mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.5727444Z   Downloading uvicorn-0.57.0-py3-none-any.whl.metadata (6.8 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.7000715Z Collecting aiohappyeyeballs>=2.5.0 (from aiohttp<4,>=3.7.0->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.7187576Z   Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata (5.9 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.7826642Z Collecting aiosignal>=1.4.0 (from aiohttp<4,>=3.7.0->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.8016321Z   Downloading aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.8286689Z Collecting attrs>=17.3.0 (from aiohttp<4,>=3.7.0->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.8471239Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.9642027Z Collecting frozenlist>=1.1.1 (from aiohttp<4,>=3.7.0->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:23.9833105Z   Downloading frozenlist-1.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (20 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:24.2741566Z Collecting multidict<8.0,>=4.5 (from aiohttp<4,>=3.7.0->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:24.2929511Z   Downloading multidict-7.3.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (6.1 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:24.3995068Z Collecting propcache>=0.2.0 (from aiohttp<4,>=3.7.0->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:24.4185733Z   Downloading propcache-0.5.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (25 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:24.7163849Z Collecting yarl<2.0,>=1.25.1 (from aiohttp<4,>=3.7.0->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:24.7558536Z   Downloading yarl-1.25.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (111 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:24.8491054Z Collecting Mako (from alembic!=1.10.0,<2->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:24.8699255Z   Downloading mako-1.4.3-py3-none-any.whl.metadata (2.9 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.0230298Z Collecting cffi>=2.0.0 (from cryptography<51,>=43.0.0->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.0417419Z   Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.0718666Z Collecting certifi>=2026.10.19 (from databricks-sdk<1,>=0.20.0->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.0907246Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.1341409Z Collecting google-auth~=2.0 (from databricks-sdk<1,>=0.20.0->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.1528496Z   Downloading google_auth-2.63.7-py3-none-any.whl.metadata (6.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.3578446Z Collecting urllib3<3,>=1.26 (from databricks-sdk<1,>=0.20.0->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.3766687Z   Downloading urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.5379418Z Collecting typing-inspection>=0.4.2 (from fastapi<1->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.5570654Z   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.5814944Z Collecting annotated-doc>=0.0.2 (from fastapi<1->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.6005390Z   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.6302029Z Collecting blinker>=1.9.0 (from Flask<4->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.6489151Z   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.6742929Z Collecting itsdangerous>=2.2.0 (from Flask<4->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.6926476Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.7924502Z Requirement already satisfied: markupsafe>=2.1.1 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from Flask<4->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14)) (3.0.3)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.8209707Z Collecting werkzeug>=3.1.0 (from Flask<4->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:25.8395659Z   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:26.0382119Z Collecting gitdb<5,>=4.0.1 (from gitpython<4,>=3.1.9->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:26.0566758Z   Downloading gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:26.8423969Z Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->gitpython<4,>=3.1.9->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:26.8638762Z   Downloading smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:26.8941784Z Collecting pyasn1-modules>=0.2.1 (from google-auth~=2.0->databricks-sdk<1,>=0.20.0->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:26.9139758Z   Downloading pyasn1_modules-0.4.2-py3-none-any.whl.metadata (3.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:26.9500460Z Collecting graphql-core<3.3,>=3.1 (from graphene<4->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:26.9685269Z   Downloading graphql_core-3.2.14-py3-none-any.whl.metadata (11 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:26.9945082Z Collecting graphql-relay<3.3,>=3.1 (from graphene<4->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.0131639Z   Downloading graphql_relay-3.2.0-py3-none-any.whl.metadata (12 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.0170356Z Collecting python-dateutil>=2.9.0 (from pandas>=2.0->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 11))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.0356234Z   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.0686823Z Collecting zipp>=3.20 (from importlib_metadata!=4.7.0,<11,>=3.7.0->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.0870974Z   Downloading zipp-4.1.2-py3-none-any.whl.metadata (3.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.1111092Z Collecting lazy-importer>=0.1 (from importlib_metadata!=4.7.0,<11,>=3.7.0->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.1294202Z   Downloading lazy_importer-0.1.0-py3-none-any.whl.metadata (7.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.1725351Z Collecting opentelemetry-semantic-conventions==0.67b1 (from opentelemetry-sdk<3,>=1.9.0->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.1910516Z   Downloading opentelemetry_semantic_conventions-0.67b1-py3-none-any.whl.metadata (2.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.2192740Z Collecting annotated-types>=0.6.0 (from pydantic<3,>=2.0.0->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.2384156Z   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.8513766Z Collecting pydantic-core==2.50.5 (from pydantic<3,>=2.0.0->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.8703752Z   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.9037312Z Collecting six>=1.5 (from python-dateutil>=2.9.0->pandas>=2.0->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 11))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:27.9224653Z   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.0292374Z Collecting charset_normalizer<4,>=2 (from requests<3,>=2.17.3->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.0480136Z   Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.0843930Z Collecting prettytable>=3.9 (from skops<1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.1034290Z   Downloading prettytable-3.19.0-py3-none-any.whl.metadata (37 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.1469723Z Collecting altair!=5.4.0,!=5.4.1,<7,>=5.0.0 (from streamlit>=1.32->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 15))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.1659032Z   Downloading altair-6.4.0-py3-none-any.whl.metadata (9.7 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.1972037Z Collecting pydeck<1,>=0.8.0b4 (from streamlit>=1.32->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 15))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.2157793Z   Downloading pydeck-0.9.4-py2.py3-none-any.whl.metadata (4.2 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.3306764Z Collecting websockets<18,>=12.0.0 (from streamlit>=1.32->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 15))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.3503237Z   Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.3994980Z Collecting watchdog<8,>=2.1.5 (from streamlit>=1.32->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 15))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.4186249Z   Downloading watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl.metadata (69 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.4545216Z Collecting jsonschema>=4.18.0 (from altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit>=1.32->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 15))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.4729685Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.5119025Z Collecting narwhals>=2.4.0 (from altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit>=1.32->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 15))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.5303248Z   Downloading narwhals-2.31.0-py3-none-any.whl.metadata (15 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.5754923Z Collecting iniconfig>=2 (from pytest>=8.0->-r requirements-dev.txt (line 2))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.5983241Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.6238195Z Collecting pluggy<2,>=1.6 (from pytest>=8.0->-r requirements-dev.txt (line 2))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.6448385Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.6742338Z Collecting pygments>=2.15 (from pytest>=8.0->-r requirements-dev.txt (line 2))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.6930576Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.7257508Z Collecting pycparser (from cffi>=2.0.0->cryptography<51,>=43.0.0->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.7439617Z   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.7858767Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=4.18.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit>=1.32->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 15))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.8043419Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.8345598Z Collecting referencing>=0.28.4 (from jsonschema>=4.18.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit>=1.32->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 15))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:28.8529784Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.1322064Z Collecting rpds-py>=0.25.0 (from jsonschema>=4.18.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit>=1.32->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 15))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.1509521Z   Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.1915616Z Collecting wcwidth>=0.3.5 (from prettytable>=3.9->skops<1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.2101127Z   Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.2443606Z Collecting pyasn1<0.7.0,>=0.6.1 (from pyasn1-modules>=0.2.1->google-auth~=2.0->databricks-sdk<1,>=0.20.0->mlflow-skinny==3.18.1->mlflow>=2.10->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 14))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.2635290Z   Downloading pyasn1-0.6.5-py3-none-any.whl.metadata (8.4 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.2918827Z Requirement already satisfied: mpmath<1.4,>=1.1.0 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from sympy>=1.13.3->torch>=2.0->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 3)) (1.3.0)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.3278797Z Collecting shellingham>=1.3.0 (from typer->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.3462599Z   Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.3823973Z Collecting rich>=13.8.0 (from typer->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.4035164Z   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.4323983Z Collecting markdown-it-py>=2.2.0 (from rich>=13.8.0->typer->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.4510172Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.4859711Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.8.0->typer->transformers<6,>=4.38->-r /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/requirements.txt (line 4))
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.5044703Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:29.5295995Z Downloading scikit_learn-1.6.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.1 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.0478135Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.1/13.1 MB 25.5 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.0665501Z Downloading transformers-5.27.1-py3-none-any.whl (14.0 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.3381425Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.0/14.0 MB 51.6 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.3568191Z Downloading huggingface_hub-2.7.0-py3-none-any.whl (869 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.3711813Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 870.0/870.0 kB 52.5 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.3897406Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.4168546Z Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.4840353Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 65.1 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.5030595Z Downloading httpx2-2.18.1-py3-none-any.whl (99 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.5234060Z Downloading httpcore2-2.18.1-py3-none-any.whl (87 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.5472827Z Downloading kernels-0.19.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.7 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.5855310Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.7/2.7 MB 67.5 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.6043363Z Downloading tokenizers-0.23.3-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.4 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.6475661Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 76.7 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.6713522Z Downloading flaml-2.8.0-py3-none-any.whl (357 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:30.6982799Z Downloading xgboost-3.4.1-py3-none-manylinux_2_28_x86_64.whl (57.6 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:31.4290438Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 57.6/57.6 MB 78.8 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:31.4479628Z Downloading pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:31.6463043Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 60.0 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:31.6655024Z Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:31.6872589Z Downloading matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:31.7689006Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 120.6 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:31.7934481Z Downloading mlflow-3.18.1-py3-none-any.whl (12.6 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:31.9051842Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.6/12.6 MB 113.0 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:31.9239418Z Downloading mlflow_skinny-3.18.1-py3-none-any.whl (4.4 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:31.9646246Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 113.0 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:31.9831690Z Downloading mlflow_tracing-3.18.1-py3-none-any.whl (2.1 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:31.9993531Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 126.8 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.0215394Z Downloading aiohttp-3.14.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.9 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.0373695Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 118.5 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.0560913Z Downloading alembic-1.20.1-py3-none-any.whl (270 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.0775707Z Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.0982815Z Downloading cachetools-7.3.6-py3-none-any.whl (20 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.1187420Z Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.1387830Z Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl (4.8 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.1998650Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.8/4.8 MB 75.9 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.2186115Z Downloading databricks_sdk-0.176.0-py3-none-any.whl (1.4 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.2293083Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 123.6 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.2480419Z Downloading docker-7.2.0-py3-none-any.whl (148 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.2696075Z Downloading fastapi-0.168.1-py3-none-any.whl (164 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.2899420Z Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.3105870Z Downloading flask_cors-6.0.5-py3-none-any.whl (16 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.3307993Z Downloading gitpython-3.2.1-py3-none-any.whl (231 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.3608247Z Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.3813942Z Downloading google_auth-2.63.7-py3-none-any.whl (283 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.4024750Z Downloading graphene-3.4.3-py2.py3-none-any.whl (114 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.4256305Z Downloading graphql_core-3.2.14-py3-none-any.whl (279 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.4462855Z Downloading graphql_relay-3.2.0-py3-none-any.whl (16 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.4664098Z Downloading gunicorn-26.2.0-py3-none-any.whl (228 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.4885257Z Downloading huey-3.5.5-py3-none-any.whl (138 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.5088437Z Downloading importlib_metadata-10.2.0-py3-none-any.whl (34 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.5368522Z Downloading multidict-7.3.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (548 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.5433638Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 549.0/549.0 kB 62.9 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.5624434Z Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.7048089Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 110.1 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.7239598Z Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.7443331Z Downloading opentelemetry_proto-1.46.1-py3-none-any.whl (72 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.7664743Z Downloading opentelemetry_sdk-1.46.1-py3-none-any.whl (143 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.7870019Z Downloading opentelemetry_semantic_conventions-0.67b1-py3-none-any.whl (223 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.8101153Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.8304669Z Downloading protobuf-7.37.0-cp310-abi3-manylinux2014_x86_64.whl (360 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:32.8524385Z Downloading pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl (55.0 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.2843204Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.0/55.0 MB 127.4 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.3051643Z Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.3335582Z Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.3495601Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 145.2 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.3680976Z Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.3886278Z Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.4104751Z Downloading python_multipart-0.0.34-py3-none-any.whl (32 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.4305832Z Downloading pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (848 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.4555112Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 848.8/848.8 kB 25.3 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.4743382Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.4950497Z Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.5160479Z Downloading idna-3.22-py3-none-any.whl (70 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.5362659Z Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.8293670Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 120.6 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.8481229Z Downloading skops-0.16.0-py3-none-any.whl (148 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.8686046Z Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.8893375Z Downloading sqlalchemy-2.1.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.8 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.9256910Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.8/4.8 MB 130.5 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.9445865Z Downloading sqlparse-0.6.1-py3-none-any.whl (51 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.9649424Z Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:33.9852583Z Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.0155109Z Downloading uvicorn-0.57.0-py3-none-any.whl (89 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.0361481Z Downloading yarl-1.25.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (117 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.0576819Z Downloading streamlit-1.68.0-py3-none-any.whl (11.4 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.2045522Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.4/11.4 MB 79.2 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.2236291Z Downloading altair-6.4.0-py3-none-any.whl (799 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.2330504Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 799.0/799.0 kB 77.9 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.2517756Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.2718734Z Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.3203615Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 148.1 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.3390308Z Downloading pydeck-0.9.4-py2.py3-none-any.whl (13.1 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.4513737Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.1/13.1 MB 116.9 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.4701987Z Downloading watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl (116 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.4906581Z Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.5110420Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.5328048Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.5532393Z Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.5735630Z Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.5935585Z Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.6135262Z Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.6355277Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.6556781Z Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.6773598Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.6976013Z Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.7181004Z Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (383 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.7550076Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.7749425Z Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.8240298Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 137.3 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.8429958Z Downloading frozenlist-1.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (242 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.8636595Z Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.8837238Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.9038125Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.9254253Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.9453110Z Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.9555711Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 146.1 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.9748026Z Downloading lazy_importer-0.1.0-py3-none-any.whl (12 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:34.9948814Z Downloading narwhals-2.31.0-py3-none-any.whl (510 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.0167165Z Downloading prettytable-3.19.0-py3-none-any.whl (37 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.0425377Z Downloading propcache-0.5.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (250 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.0630136Z Downloading pyasn1_modules-0.4.2-py3-none-any.whl (181 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.0834572Z Downloading pyasn1-0.6.5-py3-none-any.whl (84 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.1090429Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.1211457Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 96.0 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.1395752Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.1598173Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.1802336Z Downloading regex-2026.12.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (824 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.1874978Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 824.5/824.5 kB 101.8 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.2059542Z Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (371 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.2332661Z Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.2549240Z Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.2794660Z Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.2994617Z Downloading tomlkit-0.15.3-py3-none-any.whl (55 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.3214549Z Downloading tqdm-4.70.2-py3-none-any.whl (80 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.3416705Z Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.3616507Z Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.3823327Z Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.3891389Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 118.8 MB/s  0:00:00
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.4077833Z Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.4293430Z Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.4569893Z Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:35.4771927Z Downloading nvidia_nccl_cu13-2.32.7-py3-none-manylinux_2_27_x86_64.whl (206.6 MB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:37.4526844Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 206.6/206.6 MB 104.6 MB/s  0:00:01
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:37.4715289Z Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:37.5213198Z Downloading typer-0.29.3-py3-none-any.whl (121 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:37.5605056Z Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:37.6047369Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:37.6490560Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:37.6766886Z Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:02:38.8333658Z Installing collected packages: huey, zipp, werkzeug, websockets, wcwidth, watchdog, urllib3, typing-inspection, truststore, tqdm, tomlkit, threadpoolctl, sqlparse, sqlalchemy, smmap, six, shellingham, safetensors, rpds-py, regex, pyyaml, python-multipart, python-dotenv, pyparsing, pygments, pydantic-core, pycparser, pyasn1, pyarrow, protobuf, propcache, pluggy, pillow, packaging, opentelemetry-api, nvidia-nccl-cu13, numpy, narwhals, multidict, mdurl, Mako, lazy-importer, kiwisolver, itsdangerous, iniconfig, idna, hf-xet, h11, gunicorn, graphql-core, frozenlist, fonttools, cycler, cloudpickle, click, charset_normalizer, certifi, cachetools, blinker, attrs, annotated-types, annotated-doc, aiohappyeyeballs, yarl, uvicorn, scipy, requests, referencing, python-dateutil, pytest, pydeck, pydantic, pyasn1-modules, prettytable, opentelemetry-semantic-conventions, opentelemetry-proto, markdown-it-py, joblib, importlib_metadata, httpcore2, graphql-relay, gitdb, Flask, flaml, contourpy, cffi, anyio, alembic, aiosignal, xgboost, starlette, scikit-learn, rich, pandas, opentelemetry-sdk, matplotlib, jsonschema-specifications, httpx2, graphene, gitpython, Flask-CORS, docker, cryptography, aiohttp, typer, skops, jsonschema, huggingface-hub, google-auth, fastapi, tokenizers, kernels, databricks-sdk, altair, transformers, streamlit, mlflow-tracing, mlflow-skinny, mlflow
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:03:20.0419337Z 
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:03:20.0490458Z Successfully installed Flask-3.1.3 Flask-CORS-6.0.5 Mako-1.4.3 aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 alembic-1.20.1 altair-6.4.0 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 attrs-26.1.0 blinker-1.9.0 cachetools-7.3.6 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.3 contourpy-1.4.0 cryptography-50.0.2 cycler-0.12.1 databricks-sdk-0.176.0 docker-7.2.0 fastapi-0.168.1 flaml-2.8.0 fonttools-4.69.1 frozenlist-1.8.0 gitdb-4.0.12 gitpython-3.2.1 google-auth-2.63.7 graphene-3.4.3 graphql-core-3.2.14 graphql-relay-3.2.0 gunicorn-26.2.0 h11-0.16.0 hf-xet-1.8.2 httpcore2-2.18.1 httpx2-2.18.1 huey-3.5.5 huggingface-hub-2.7.0 idna-3.22 importlib_metadata-10.2.0 iniconfig-2.3.1 itsdangerous-2.2.0 joblib-1.6.0 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 kernels-0.19.1 kiwisolver-1.5.1 lazy-importer-0.1.0 markdown-it-py-4.3.0 matplotlib-3.11.2 mdurl-0.1.2 mlflow-3.18.1 mlflow-skinny-3.18.1 mlflow-tracing-3.18.1 multidict-7.3.0 narwhals-2.31.0 numpy-2.5.5 nvidia-nccl-cu13-2.32.7 opentelemetry-api-1.46.1 opentelemetry-proto-1.46.1 opentelemetry-sdk-1.46.1 opentelemetry-semantic-conventions-0.67b1 packaging-26.4 pandas-3.1.2 pillow-13.0.0 pluggy-1.7.0 prettytable-3.19.0 propcache-0.5.4 protobuf-7.37.0 pyarrow-26.0.1 pyasn1-0.6.5 pyasn1-modules-0.4.2 pycparser-3.12 pydantic-2.14.4 pydantic-core-2.50.5 pydeck-0.9.4 pygments-2.21.0 pyparsing-3.3.3 pytest-9.2.0 python-dateutil-2.9.0.post0 python-dotenv-1.2.4 python-multipart-0.0.34 pyyaml-6.0.5 referencing-0.37.0 regex-2026.12.10 requests-2.34.2 rich-15.0.0 rpds-py-2026.9.1 safetensors-0.8.0 scikit-learn-1.6.1 scipy-1.18.1 shellingham-1.5.4 six-1.17.0 skops-0.16.0 smmap-5.0.3 sqlalchemy-2.1.10 sqlparse-0.6.1 starlette-1.10.0 streamlit-1.68.0 threadpoolctl-3.8.0 tokenizers-0.23.3 tomlkit-0.15.3 tqdm-4.70.2 transformers-5.27.1 truststore-0.10.5 typer-0.29.3 typing-inspection-0.4.5 urllib3-2.8.1 uvicorn-0.57.0 watchdog-7.1.1 wcwidth-0.9.6 websockets-17.4 werkzeug-3.1.9 xgboost-3.4.1 yarl-1.25.1 zipp-4.1.2
+Unit + local-artifact integration tests	Install dependencies (CPU-only PyTorch)	2026-12-15T21:03:20.5269693Z Python 3.12.16
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	﻿2026-12-15T21:03:20.7704998Z ##[group]Run python -m pytest -m "not hf" --junitxml=test-results/junit.xml
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:20.7705464Z ^[[36;1mpython -m pytest -m "not hf" --junitxml=test-results/junit.xml^[[0m
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:20.7736453Z shell: /usr/bin/bash -e {0}
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:20.7736668Z env:
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:20.7737013Z   PYTHON_VERSION: 3.12
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:20.7737213Z   MLFLOW_DISABLE_AGENT_HINT: 1
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:20.7737470Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:20.7737817Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:20.7738171Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:20.7738483Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:20.7738798Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:20.7739105Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:20.7739369Z ##[endgroup]
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:23.2158158Z ============================= test session starts ==============================
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:23.2158980Z platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:23.2159440Z rootdir: /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:23.2159854Z configfile: pytest.ini
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:23.2160043Z testpaths: tests
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:23.2160222Z plugins: anyio-4.16.0
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:23.2160431Z collected 161 items / 8 deselected / 153 selected
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:23.2160607Z 
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:24.5616357Z tests/integration/test_app_real_models.py .                              [  0%]
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:25.3156767Z tests/integration/test_real_automl.py .............                      [  9%]
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:25.3745218Z tests/integration/test_saved_results.py .................                [ 20%]
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:28.6203301Z tests/unit/test_app_ui.py .................                              [ 31%]
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:28.7331592Z tests/unit/test_automl_path.py .................................         [ 52%]
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:28.7721382Z tests/unit/test_config.py ..........................                     [ 69%]
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:28.8021217Z tests/unit/test_hf_path.py ...........................                   [ 87%]
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:29.0020731Z tests/unit/test_input_and_preprocessing.py ...................           [100%]
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:29.0021281Z 
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:29.0021671Z - generated xml file: /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops/test-results/junit.xml -
+Unit + local-artifact integration tests	Run tests (excludes real Hugging Face downloads)	2026-12-15T21:03:29.0022306Z ====================== 153 passed, 8 deselected in 6.95s =======================
+Unit + local-artifact integration tests	Streamlit server smoke test	﻿2026-12-15T21:03:29.4243489Z ##[group]Run python scripts/smoke_test_server.py | tee test-results/server_smoke.txt
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4244008Z ^[[36;1mpython scripts/smoke_test_server.py | tee test-results/server_smoke.txt^[[0m
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4274485Z shell: /usr/bin/bash -e {0}
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4274708Z env:
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4274884Z   PYTHON_VERSION: 3.12
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4275083Z   MLFLOW_DISABLE_AGENT_HINT: 1
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4275349Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4275706Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4276074Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4276382Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4276690Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4277002Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4277279Z ##[endgroup]
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:29.4763423Z $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m streamlit run app.py --server.headless true --server.port 8599 --browser.gatherUsageStats false
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:30.8284668Z health check: 200 'ok'
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:30.8285107Z GET /: 200, 7863 bytes, streamlit page: True
+Unit + local-artifact integration tests	Streamlit server smoke test	2026-12-15T21:03:30.8285451Z server stopped
+Unit + local-artifact integration tests	Write test summary	﻿2026-12-15T21:03:30.8742194Z ##[group]Run python - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8742615Z ^[[36;1mpython - <<'EOF' >> "$GITHUB_STEP_SUMMARY"^[[0m
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8742912Z ^[[36;1mimport pathlib, xml.etree.ElementTree as ET^[[0m
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8743397Z ^[[36;1mpath = pathlib.Path('test-results/junit.xml')^[[0m
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8743663Z ^[[36;1mif not path.exists():^[[0m
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8743960Z ^[[36;1m    print('### Tests did not produce a report (see the install step log)')^[[0m
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8744271Z ^[[36;1melse:^[[0m
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8744493Z ^[[36;1m    s = ET.parse(path).getroot().find('testsuite')^[[0m
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8744922Z ^[[36;1m    print('### pytest: {tests} tests, {failures} failed, {errors} errors, {skipped} skipped'.format(**s.attrib))^[[0m
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8745327Z ^[[36;1m    for case in s.iter('testcase'):^[[0m
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8745645Z ^[[36;1m        if case.find('failure') is not None or case.find('error') is not None:^[[0m
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8746040Z ^[[36;1m            print(f"- FAILED `{case.get('classname')}::{case.get('name')}`")^[[0m
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8746400Z ^[[36;1mEOF^[[0m
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8776599Z shell: /usr/bin/bash -e {0}
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8776814Z env:
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8776986Z   PYTHON_VERSION: 3.12
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8777199Z   MLFLOW_DISABLE_AGENT_HINT: 1
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8777460Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8777812Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8778152Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8778457Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8778765Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8779074Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Unit + local-artifact integration tests	Write test summary	2026-12-15T21:03:30.8779340Z ##[endgroup]
+Unit + local-artifact integration tests	Upload test results	﻿2026-12-15T21:03:30.9640056Z ##[group]Run actions/upload-artifact@v4
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9640325Z with:
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9640504Z   name: test-results
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9640699Z   path: test-results/
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9641053Z   if-no-files-found: warn
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9641263Z   compression-level: 6
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9641449Z   overwrite: false
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9641645Z   include-hidden-files: false
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9641846Z env:
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9642028Z   PYTHON_VERSION: 3.12
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9642214Z   MLFLOW_DISABLE_AGENT_HINT: 1
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9642460Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9642809Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9643150Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9643455Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9643766Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9644070Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:30.9644367Z ##[endgroup]
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:31.0998026Z (node:2431) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:31.0998660Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:31.1091975Z With the provided path, there will be 3 files uploaded
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:31.1092612Z Artifact name is valid!
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:31.1092913Z Root directory input is valid!
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:31.4068389Z Beginning upload of artifact content to blob storage
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:31.4260303Z (node:2431) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:31.6542951Z Uploaded bytes 4508
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:31.9920591Z Finished uploading artifact content to blob storage!
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:31.9921560Z SHA256 digest of uploaded artifact zip is fb5113c10ade9c2e9778d8fa43c353b5d9531388dac3b8f8c3e32e6b9c9591b3
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:31.9922316Z Finalizing artifact upload
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:32.3469350Z Artifact test-results.zip successfully finalized. Artifact ID 16929337476
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:32.3469953Z Artifact test-results has been successfully uploaded! Final size is 4508 bytes. Artifact ID is 16929337476
+Unit + local-artifact integration tests	Upload test results	2026-12-15T21:03:32.3475323Z Artifact download URL: https://github.com/djud6/aig130-emotion-classification-mlops/actions/runs/49646456172/artifacts/16929337476
+Unit + local-artifact integration tests	Post Run actions/setup-python@v6	﻿2026-12-15T21:03:32.3653468Z Post job cleanup.
+Unit + local-artifact integration tests	Post Run actions/setup-python@v6	2026-12-15T21:03:32.4791846Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops --files-from manifest.txt --use-compress-program zstdmt
+Unit + local-artifact integration tests	Post Run actions/setup-python@v6	2026-12-15T21:03:34.5591476Z Sent 0 of 749546805 (0.0%), 0.0 MBs/sec
+Unit + local-artifact integration tests	Post Run actions/setup-python@v6	2026-12-15T21:03:35.5548179Z Sent 402653184 of 749546805 (53.7%), 192.0 MBs/sec
+Unit + local-artifact integration tests	Post Run actions/setup-python@v6	2026-12-15T21:03:36.5555029Z Sent 749546805 of 749546805 (100.0%), 238.2 MBs/sec
+Unit + local-artifact integration tests	Post Run actions/setup-python@v6	2026-12-15T21:03:36.9022955Z Cache saved with the key: setup-python-Linux-x64-26.04-Ubuntu-python-3.12.16-pip-d0fc48ae627cc4b580b49647259510f4725a63e27674aca92326cd53679f8564
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	﻿2026-12-15T21:03:36.9454317Z Post job cleanup.
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.0142333Z [command]/usr/bin/git version
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.0178449Z git version 2.56.1
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.0212359Z Temporarily overriding HOME='/home/runner/work/_temp/44c5663c-c31b-4f3b-b443-e1d984421f8e' before making global git config changes
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.0213370Z Adding repository directory to the temporary git global config as a safe directory
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.0217288Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aig130-emotion-classification-mlops/aig130-emotion-classification-mlops
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.0253126Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.0299468Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.0673503Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.0703136Z http.https://github.com/.extraheader
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.0719584Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.0791888Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.1082950Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Unit + local-artifact integration tests	Post Run actions/checkout@v5	2026-12-15T21:03:37.1114290Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Unit + local-artifact integration tests	Complete job	﻿2026-12-15T21:03:37.1475403Z Cleaning up orphan processes
+Unit + local-artifact integration tests	Complete job	2026-12-15T21:03:37.1765107Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

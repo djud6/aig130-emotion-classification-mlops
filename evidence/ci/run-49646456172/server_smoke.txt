@@ -1,0 +1,4 @@
+$ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m streamlit run app.py --server.headless true --server.port 8599 --browser.gatherUsageStats false
+health check: 200 'ok'
+GET /: 200, 7863 bytes, streamlit page: True
+server stopped
